@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="180" fill="#ffffff"/>
+  <rect x="24" y="46" width="220" height="96" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="134" y="86" font-size="13.5" text-anchor="middle" fill="#1a1a1a" font-weight="600">EPISODIC</text>
+  <text x="134" y="110" font-size="12" text-anchor="middle" fill="#444">raw timeline</text>
+  <rect x="436" y="46" width="240" height="96" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="556" y="86" font-size="13.5" text-anchor="middle" fill="#1a1a1a" font-weight="600">SEMANTIC</text>
+  <text x="556" y="110" font-size="12" text-anchor="middle" fill="#444">condensed, durable facts</text>
+  <line x1="244" y1="94" x2="434" y2="94" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="339" y="82" font-size="12" text-anchor="middle" fill="#555">summarize into facts</text>
+
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" style="max-width:100%;height:auto;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" role="img" aria-label="Short-term memory - the thread's checkpoint">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="758" height="248" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="22" y="30" font-size="15" font-weight="700" fill="#0f172a">Short-term memory: the thread's checkpoint</text>
+<text x="22" y="52" font-size="12" fill="#64748b">Same thread_id resumes the saved state; a new thread_id starts blank.</text>
+<rect x="44" y="84" width="92" height="38" rx="19.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="90.0" y="103.0" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle" dominant-baseline="middle">thread A</text>
+<line x1="136" y1="103" x2="196" y2="103" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="196" y="81" width="120" height="44" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="256.0" y="103.0" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle" dominant-baseline="middle">agent</text>
+<line x1="316" y1="103" x2="392" y2="103" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="354.0" y="96.0" font-size="11" fill="#64748b" text-anchor="middle">save</text>
+<rect x="392" y="81" width="200" height="44" rx="12" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="492.0" y="95.5" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle" dominant-baseline="middle">checkpoint saved</text>
+<text x="492.0" y="110.5" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle" dominant-baseline="middle">under “A”</text>
+<text x="602" y="98" font-size="10.5" fill="#64748b" text-anchor="start">re-invoke(A)</text>
+<text x="602" y="112" font-size="10.5" fill="#64748b" text-anchor="start">→ remembers Sam</text>
+<rect x="44" y="168" width="92" height="38" rx="19.0" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="90.0" y="187.0" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" dominant-baseline="middle">thread B</text>
+<line x1="136" y1="187" x2="196" y2="187" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="196" y="165" width="120" height="44" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="256.0" y="187.0" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle" dominant-baseline="middle">agent</text>
+<line x1="316" y1="187" x2="392" y2="187" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="354.0" y="180.0" font-size="11" fill="#64748b" text-anchor="middle">look up</text>
+<rect x="392" y="165" width="200" height="44" rx="12" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="492.0" y="187.0" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle" dominant-baseline="middle">nothing under “B”</text>
+<text x="602" y="190" font-size="10.5" fill="#64748b" text-anchor="start">→ blank slate</text>
+</svg>

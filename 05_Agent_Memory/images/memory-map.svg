@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" style="max-width:100%;height:auto;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" role="img" aria-label="The five kinds of memory (CoALA)">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="758" height="298" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="22" y="30" font-size="15" font-weight="700" fill="#0f172a">The five kinds of memory (CoALA)</text>
+<text x="22" y="52" font-size="12" fill="#64748b">Two questions sort any memory: how long should it live, and what kind of thing is it?</text>
+<text x="44" y="80" font-size="11" fill="#64748b" text-anchor="start">How long? ►</text>
+<rect x="120" y="68" width="290" height="50" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="265.0" y="85.5" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle" dominant-baseline="middle">Short-term - within one chat</text>
+<text x="265.0" y="100.5" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle" dominant-baseline="middle">checkpointer · keyed by thread_id</text>
+<rect x="430" y="68" width="290" height="50" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="575.0" y="85.5" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle" dominant-baseline="middle">Long-term - across chats</text>
+<text x="575.0" y="100.5" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle" dominant-baseline="middle">store · keyed by namespace</text>
+<text x="575" y="150" font-size="11" fill="#64748b" text-anchor="middle">What kind of long-term memory?</text>
+<line x1="575" y1="118" x2="575" y2="158" stroke="#64748b" stroke-width="1.4"/>
+<line x1="149" y1="158" x2="611" y2="158" stroke="#64748b" stroke-width="1.4"/>
+<line x1="149" y1="158" x2="149" y2="176" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="380" y1="158" x2="380" y2="176" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah)"/>
+<line x1="611" y1="158" x2="611" y2="176" stroke="#64748b" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="44" y="178" width="210" height="72" rx="12" fill="#d1fae5" stroke="#10b981" stroke-width="1.5"/>
+<text x="149.0" y="199.0" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle" dominant-baseline="middle">Semantic</text>
+<text x="149.0" y="214.0" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle" dominant-baseline="middle">facts &amp; knowledge</text>
+<text x="149.0" y="229.0" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle" dominant-baseline="middle">(embeddings + search)</text>
+<rect x="275" y="178" width="210" height="72" rx="12" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5"/>
+<text x="380.0" y="199.0" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle" dominant-baseline="middle">Episodic</text>
+<text x="380.0" y="214.0" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle" dominant-baseline="middle">past experiences</text>
+<text x="380.0" y="229.0" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle" dominant-baseline="middle">(few-shot from wins)</text>
+<rect x="506" y="178" width="210" height="72" rx="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.5"/>
+<text x="611.0" y="199.0" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle" dominant-baseline="middle">Procedural</text>
+<text x="611.0" y="214.0" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle" dominant-baseline="middle">how to behave</text>
+<text x="611.0" y="229.0" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle" dominant-baseline="middle">(self-editing instructions)</text>
+<text x="44" y="274" font-size="11" fill="#64748b" text-anchor="start">Short-term rides in the checkpointer; the other four live in the store.</text>
+</svg>

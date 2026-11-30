@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="240" fill="#ffffff"/>
+  <rect x="24" y="40" width="260" height="160" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="154" y="70" font-size="13.5" text-anchor="middle" fill="#1a1a1a" font-weight="600">SEMANTIC memory</text>
+  <text x="154" y="92" font-size="12" text-anchor="middle" fill="#444">(vector store)</text>
+  <text x="154" y="124" font-size="12" text-anchor="middle" fill="#333">Sam has a bad knee</text>
+  <text x="154" y="150" font-size="12" text-anchor="middle" fill="#333">Sam is allergic to peanuts</text>
+  <text x="154" y="176" font-size="12" text-anchor="middle" fill="#333">store sells trail-running shoes</text>
+  <rect x="456" y="86" width="170" height="70" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="541.0" y="125.33333333333333" font-size="13" text-anchor="middle" fill="#1a1a1a">working memory</text>
+  <line x1="284" y1="120" x2="454" y2="120" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="369" y="108" font-size="12" text-anchor="middle" fill="#555">top-K relevant facts</text>
+
+</svg>

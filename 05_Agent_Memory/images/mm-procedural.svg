@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 236" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="864" height="236" fill="#ffffff"/>
+  <rect x="24" y="44" width="140" height="40" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="94.0" y="68.33333333333333" font-size="13" text-anchor="middle" fill="#1a1a1a">skill.md</text>
+  <text x="94" y="100" font-size="11" text-anchor="middle" fill="#777">procedural memory</text>
+  <line x1="164" y1="64" x2="226" y2="64" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="228" y="44" width="160" height="40" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="308.0" y="68.33333333333333" font-size="13" text-anchor="middle" fill="#1a1a1a">system prompt</text>
+  <rect x="228" y="106" width="160" height="40" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="308.0" y="130.33333333333334" font-size="13" text-anchor="middle" fill="#1a1a1a">chat history</text>
+  <rect x="228" y="168" width="160" height="40" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="308.0" y="192.33333333333334" font-size="13" text-anchor="middle" fill="#1a1a1a">user prompt</text>
+  <rect x="452" y="96" width="160" height="66" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="532.0" y="133.33333333333334" font-size="13" text-anchor="middle" fill="#1a1a1a">working memory</text>
+  <line x1="388" y1="64" x2="450" y2="120" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <line x1="388" y1="126" x2="450" y2="130" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <line x1="388" y1="188" x2="450" y2="146" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <ellipse cx="740" cy="129" rx="84" ry="44" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="740" y="134" font-size="14" text-anchor="middle" fill="#1a1a1a">LLM</text>
+  <line x1="612" y1="129" x2="654" y2="129" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+
+</svg>

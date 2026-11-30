@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 160" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="810" height="160" fill="#ffffff"/>
+  <rect x="24" y="56" width="96" height="46" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="72.0" y="83.33333333333333" font-size="13" text-anchor="middle" fill="#1a1a1a">you</text>
+  <line x1="122" y1="79" x2="308" y2="79" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="215" y="66" font-size="12" text-anchor="middle" fill="#555">what does my company do?</text>
+  <ellipse cx="400" cy="79" rx="90" ry="46" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="400" y="84" font-size="14" text-anchor="middle" fill="#1a1a1a">LLM</text>
+  <line x1="490" y1="79" x2="556" y2="79" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="560" y="52" width="220" height="54" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="670" y="84" font-size="12.5" text-anchor="middle" fill="#1a1a1a">...I have no idea who you are.</text>
+
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="210" fill="#ffffff"/>
+  <rect x="24" y="70" width="120" height="46" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="84.0" y="97.33333333333333" font-size="13" text-anchor="middle" fill="#1a1a1a">reply</text>
+  <line x1="144" y1="93" x2="298" y2="93" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="221" y="82" font-size="12" text-anchor="middle" fill="#555">write it down</text>
+  <rect x="300" y="30" width="376" height="150" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="488" y="62" font-size="13.5" text-anchor="middle" fill="#1a1a1a" font-weight="600">EPISODIC memory</text>
+  <text x="488" y="84" font-size="12" text-anchor="middle" fill="#444">append: timestamp + what happened</text>
+  <text x="488" y="118" font-size="12" text-anchor="middle" fill="#333">2026-11-23  Sam liked the chair-squat routine</text>
+  <text x="488" y="144" font-size="12" text-anchor="middle" fill="#333">2026-11-24  Sam asked about headaches</text>
+
+</svg>

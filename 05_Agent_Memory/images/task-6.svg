@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" style="max-width:100%;height:auto;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" role="img" aria-label="Procedural memory - the agent edits its own rules">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="758" height="258" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="22" y="30" font-size="15" font-weight="700" fill="#0f172a">Procedural memory: the agent edits its own rules</text>
+<text x="22" y="52" font-size="12" fill="#64748b">Feedback → reflect → new instructions, versioned and persisted.</text>
+<rect x="44" y="96" width="130" height="50" rx="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.5"/>
+<text x="109.0" y="121.0" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle" dominant-baseline="middle">instructions v1</text>
+<line x1="174" y1="121" x2="238" y2="121" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="238" y="99" width="110" height="44" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="293.0" y="121.0" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle" dominant-baseline="middle">answer</text>
+<line x1="348" y1="121" x2="412" y2="121" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="380.0" y="114.0" font-size="11" fill="#64748b" text-anchor="middle">feedback</text>
+<rect x="412" y="99" width="110" height="44" rx="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.5"/>
+<text x="467.0" y="121.0" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle" dominant-baseline="middle">reflect</text>
+<line x1="522" y1="121" x2="586" y2="121" stroke="#64748b" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="554.0" y="114.0" font-size="11" fill="#64748b" text-anchor="middle">rewrite</text>
+<rect x="586" y="96" width="130" height="50" rx="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.5"/>
+<text x="651.0" y="121.0" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle" dominant-baseline="middle">instructions v2</text>
+<path d="M646,146 C646,196 300,196 109,150" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<text x="382" y="192" font-size="11" fill="#64748b" text-anchor="middle">next turn reads the new version</text>
+</svg>

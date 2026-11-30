@@ -1,0 +1,23 @@
+[project]
+name = "wellness-coach-app"
+version = "0.1.0"
+description = "Technical Challenge 3: a deep, multi-agent wellness coach with memory, run from a terminal"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    # the harness (Session 6) - planning, filesystem, subagents, skills
+    "deepagents>=0.7.40",
+    # agent + memory stack (Sessions 3-6)
+    "langchain>=1.5.0",
+    "langchain-openai>=1.7.4",
+    "langgraph>=1.2.21",
+    "openai>=3.50.0",
+    # optional second (web) source - needs TAVILY_API_KEY
+    "langchain-tavily>=0.2.0",
+    "python-dotenv>=1.2.4",
+]
+
+# Add a dependency with:  uv add <package>
+# Step 4 augmentations may need one, for example:
+#   langgraph-checkpoint-sqlite   (durable memory that survives a restart)
+#   managed-deepagents            (the `mda` CLI - run/deploy the same agent)
