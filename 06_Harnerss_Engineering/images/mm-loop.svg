@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="262" fill="#ffffff"/>
+  <rect x="20" y="100" width="130" height="50" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="85.0" y="129.5" font-size="13" text-anchor="middle" fill="#1a1a1a">task</text>
+  <line x1="150" y1="125" x2="218" y2="125" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <ellipse cx="300" cy="125" rx="80" ry="44" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="300" y="123" font-size="14" text-anchor="middle" fill="#1a1a1a">LLM</text>
+  <text x="300" y="140" font-size="11" text-anchor="middle" fill="#444">reads the context</text>
+  <line x1="380" y1="125" x2="446" y2="125" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <polygon points="520,79 592,125 520,171 448,125" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="520" y="129" font-size="12" text-anchor="middle" fill="#1a1a1a">tool call?</text>
+  <line x1="592" y1="125" x2="618" y2="125" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="605.0" y="116" font-size="11" text-anchor="middle" fill="#555">no</text>
+  <rect x="620" y="100" width="120" height="50" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="680.0" y="129.5" font-size="13" text-anchor="middle" fill="#1a1a1a">final answer</text>
+  <line x1="520" y1="171" x2="520" y2="196" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="534" y="188" font-size="11" text-anchor="start" fill="#555">yes</text>
+  <rect x="440" y="198" width="160" height="40" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="520.0" y="222.5" font-size="13" text-anchor="middle" fill="#1a1a1a">run the tool</text>
+  <path d="M440,218 L300,218 L300,171" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="370" y="236" font-size="11" text-anchor="middle" fill="#555">result goes back in</text>
+  <text x="380" y="30" font-size="13" text-anchor="middle" fill="#1a1a1a">Box 1 - the engine: one model, some tools, a loop until the model says "done"</text>
+
+</svg>

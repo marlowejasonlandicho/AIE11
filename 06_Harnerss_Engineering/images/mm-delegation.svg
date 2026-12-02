@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="320" fill="#ffffff"/>
+  <rect x="20" y="110" width="220" height="110" rx="10" fill="#eef0f2" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="130" y="132" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="600">coordinator window</text>
+  <text x="130" y="156" font-size="11" text-anchor="middle" fill="#444">plan</text>
+  <text x="130" y="176" font-size="11" text-anchor="middle" fill="#2f6f3e">report from researcher (200 tok)</text>
+  <text x="130" y="196" font-size="11" text-anchor="middle" fill="#2f6f3e">report from writer (300 tok)</text>
+  <line x1="240" y1="122" x2="428" y2="52" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="300" y="70" font-size="11" text-anchor="middle" fill="#555">task(researcher, ...)</text>
+  <line x1="428" y1="96" x2="242" y2="150" stroke="#555" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arw)"/>
+  <text x="360" y="140" font-size="11" text-anchor="middle" fill="#555">short report only</text>
+  <line x1="240" y1="208" x2="428" y2="278" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="300" y="262" font-size="11" text-anchor="middle" fill="#555">task(writer, ...)</text>
+  <line x1="428" y1="234" x2="242" y2="180" stroke="#555" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arw)"/>
+  <text x="372" y="196" font-size="11" text-anchor="middle" fill="#555">short report only</text>
+  <rect x="430" y="24" width="310" height="96" rx="10" fill="#f3b9c0" stroke="#c07e89" stroke-width="1.5"/>
+  <text x="585" y="46" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="600">researcher - its own fresh window</text>
+  <text x="585" y="68" font-size="11" text-anchor="middle" fill="#444">6 web pages, 25k tokens of noise</text>
+  <text x="585" y="86" font-size="11" text-anchor="middle" fill="#444">own tools, own (cheaper) model</text>
+  <text x="585" y="104" font-size="11" text-anchor="middle" fill="#444">thrown away when it finishes</text>
+  <rect x="430" y="206" width="310" height="96" rx="10" fill="#f3b9c0" stroke="#c07e89" stroke-width="1.5"/>
+  <text x="585" y="228" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="600">writer - its own fresh window</text>
+  <text x="585" y="250" font-size="11" text-anchor="middle" fill="#444">drafts, rewrites, scratch work</text>
+  <text x="585" y="268" font-size="11" text-anchor="middle" fill="#444">never seen by the coordinator</text>
+
+</svg>

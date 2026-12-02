@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="26" font-size="13" text-anchor="middle" fill="#1a1a1a">The harness = everything we bolt around the loop so it survives a long job</text>
+  <rect x="250" y="130" width="260" height="150" rx="10" fill="#eef0f2" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="380" y="150" font-size="12" text-anchor="middle" fill="#444">the agent loop (Box 1)</text>
+  <ellipse cx="330" cy="210" rx="56" ry="34" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="330" y="215" font-size="14" text-anchor="middle" fill="#1a1a1a">LLM</text>
+  <rect x="410" y="192" width="80" height="36" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="450.0" y="214.0" font-size="12" text-anchor="middle" fill="#1a1a1a">tools</text>
+  <line x1="386" y1="205" x2="408" y2="205" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <line x1="410" y1="220" x2="388" y2="220" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="30" y="60" width="180" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="120.0" y="87.0" font-size="13" text-anchor="middle" fill="#1a1a1a">1  Planning</text>
+  <text x="120.0" y="104.0" font-size="11" text-anchor="middle" fill="#444">a todo list kept in state</text>
+  <rect x="550" y="60" width="180" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="640.0" y="87.0" font-size="13" text-anchor="middle" fill="#1a1a1a">2  Context management</text>
+  <text x="640.0" y="104.0" font-size="11" text-anchor="middle" fill="#444">files + compaction</text>
+  <rect x="30" y="300" width="180" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="120.0" y="327.0" font-size="13" text-anchor="middle" fill="#1a1a1a">3  Delegation</text>
+  <text x="120.0" y="344.0" font-size="11" text-anchor="middle" fill="#444">subagents, fresh windows</text>
+  <rect x="550" y="300" width="180" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="640.0" y="327.0" font-size="13" text-anchor="middle" fill="#1a1a1a">4  Memory</text>
+  <text x="640.0" y="344.0" font-size="11" text-anchor="middle" fill="#444">a store across sessions</text>
+  <line x1="210" y1="100" x2="250" y2="150" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <line x1="550" y1="100" x2="510" y2="150" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <line x1="210" y1="320" x2="250" y2="270" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <line x1="550" y1="320" x2="510" y2="270" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="300" y="318" width="160" height="50" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="380.0" y="339.5" font-size="12" text-anchor="middle" fill="#1a1a1a">skills</text>
+  <text x="380.0" y="355.5" font-size="11" text-anchor="middle" fill="#444">playbooks loaded on demand</text>
+  <line x1="380" y1="318" x2="380" y2="282" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="300" y="50" width="160" height="50" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="380.0" y="71.5" font-size="12" text-anchor="middle" fill="#1a1a1a">middleware</text>
+  <text x="380.0" y="87.5" font-size="11" text-anchor="middle" fill="#444">hooks around every call</text>
+  <line x1="380" y1="100" x2="380" y2="128" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="290" fill="#ffffff"/>
+  <text x="380" y="26" font-size="13" text-anchor="middle" fill="#1a1a1a">Compaction: when the window hits the trigger, squash the old turns</text>
+  <rect x="30" y="56" width="500" height="36" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+  <rect x="30" y="56" width="425" height="36" rx="6" fill="#f3d7a0" stroke="#c9a94f" stroke-width="1"/>
+  <text x="242" y="79" font-size="12" text-anchor="middle" fill="#1a1a1a">old turns + old tool results  (85% full)</text>
+  <line x1="455" y1="48" x2="455" y2="100" stroke="#c0806e" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="455" y="114" font-size="11" text-anchor="middle" fill="#8a3b2a">trigger</text>
+  <line x1="300" y1="104" x2="300" y2="136" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <ellipse cx="300" cy="166" rx="100" ry="30" fill="#f3b9c0" stroke="#c07e89" stroke-width="1.5"/>
+  <text x="300" y="171" font-size="13" text-anchor="middle" fill="#1a1a1a">summarizer</text>
+  <line x1="400" y1="166" x2="520" y2="166" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="460.0" y="157" font-size="11" text-anchor="middle" fill="#555">full history archived</text>
+  <rect x="522" y="140" width="220" height="52" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="632.0" y="162.5" font-size="12" text-anchor="middle" fill="#1a1a1a">/conversation_history/...</text>
+  <text x="632.0" y="178.5" font-size="11" text-anchor="middle" fill="#444">nothing is truly lost</text>
+  <line x1="300" y1="196" x2="300" y2="222" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="30" y="226" width="500" height="36" rx="6" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+  <rect x="30" y="226" width="90" height="36" rx="6" fill="#f3b9c0" stroke="#c07e89" stroke-width="1"/>
+  <text x="75" y="249" font-size="12" text-anchor="middle" fill="#1a1a1a">summary</text>
+  <rect x="120" y="226" width="70" height="36" rx="0" fill="#ffffff" stroke="#8b949e" stroke-width="1"/>
+  <text x="155" y="249" font-size="12" text-anchor="middle" fill="#1a1a1a">recent</text>
+  <text x="360" y="249" font-size="12" text-anchor="middle" fill="#2f6f3e">room to keep working</text>
+  <rect x="560" y="222" width="180" height="46" rx="10" fill="#eef0f2" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="650.0" y="241.5" font-size="12" text-anchor="middle" fill="#1a1a1a">old tool results</text>
+  <text x="650.0" y="257.5" font-size="11" text-anchor="middle" fill="#444">body replaced by [cleared]</text>
+
+</svg>

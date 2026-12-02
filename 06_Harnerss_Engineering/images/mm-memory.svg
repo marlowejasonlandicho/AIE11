@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="280" fill="#ffffff"/>
+  <ellipse cx="100" cy="130" rx="80" ry="40" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="100" y="128" font-size="14" text-anchor="middle" fill="#1a1a1a">LLM</text>
+  <text x="100" y="145" font-size="11" text-anchor="middle" fill="#444">write_file / read_file</text>
+  <line x1="180" y1="130" x2="268" y2="130" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <polygon points="350,80 430,130 350,180 270,130" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="350" y="126" font-size="12" text-anchor="middle" fill="#1a1a1a">path starts with</text>
+  <text x="350" y="142" font-size="12" text-anchor="middle" fill="#1a1a1a">/memories/ ?</text>
+  <line x1="430" y1="130" x2="500" y2="74" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="470" y="92" font-size="11" text-anchor="middle" fill="#555">yes</text>
+  <rect x="502" y="40" width="240" height="70" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="622.0" y="64.5" font-size="13" text-anchor="middle" fill="#1a1a1a">durable store</text>
+  <text x="622.0" y="81.5" font-size="11" text-anchor="middle" fill="#444">survives every thread and restart</text>
+  <text x="622.0" y="96.5" font-size="11" text-anchor="middle" fill="#444">scoped by namespace: whose memory?</text>
+  <line x1="430" y1="130" x2="500" y2="188" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="470" y="176" font-size="11" text-anchor="middle" fill="#555">no</text>
+  <rect x="502" y="160" width="240" height="64" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="622.0" y="189.0" font-size="13" text-anchor="middle" fill="#1a1a1a">scratch files</text>
+  <text x="622.0" y="206.0" font-size="11" text-anchor="middle" fill="#444">this thread's working notes</text>
+  <text x="380" y="258" font-size="12" text-anchor="middle" fill="#444">One file interface for the model; the backend decides what lives for a turn and what lives for a year.</text>
+
+</svg>

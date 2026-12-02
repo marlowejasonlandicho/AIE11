@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 636" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="636" fill="#ffffff"/>
+  <text x="380" y="26" font-size="13" text-anchor="middle" fill="#1a1a1a">How many agents, and in what shape? Start at the top; stop at the first yes.</text>
+  <rect x="130" y="44" width="160" height="40" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="210.0" y="68.5" font-size="13" text-anchor="middle" fill="#1a1a1a">a new task</text>
+  <line x1="210" y1="84" x2="210" y2="104" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <polygon points="210,106 320,148 210,190 100,148" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="210" y="152" font-size="12" text-anchor="middle" fill="#1a1a1a">short and simple?</text>
+  <line x1="320" y1="148" x2="418" y2="148" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="369.0" y="141" font-size="11" text-anchor="middle" fill="#555">yes</text>
+  <rect x="420" y="118" width="300" height="60" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="570.0" y="152.0" font-size="12" text-anchor="middle" fill="#1a1a1a">one agent - the plain loop</text>
+  <line x1="210" y1="190" x2="210" y2="206" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="222" y="203" font-size="11" text-anchor="start" fill="#555">no</text>
+  <polygon points="210,206 320,248 210,290 100,248" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="210" y="244" font-size="12" text-anchor="middle" fill="#1a1a1a">splits into independent</text>
+  <text x="210" y="260" font-size="12" text-anchor="middle" fill="#1a1a1a">parts?</text>
+  <line x1="320" y1="248" x2="418" y2="248" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="369.0" y="241" font-size="11" text-anchor="middle" fill="#555">yes</text>
+  <rect x="420" y="218" width="300" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="570.0" y="244.0" font-size="12" text-anchor="middle" fill="#1a1a1a">lanes: one subagent per part,</text>
+  <text x="570.0" y="260.0" font-size="12" text-anchor="middle" fill="#1a1a1a">merge at the end</text>
+  <line x1="210" y1="290" x2="210" y2="306" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="222" y="303" font-size="11" text-anchor="start" fill="#555">no</text>
+  <polygon points="210,306 320,348 210,390 100,348" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="210" y="344" font-size="12" text-anchor="middle" fill="#1a1a1a">can a test or eval</text>
+  <text x="210" y="360" font-size="12" text-anchor="middle" fill="#1a1a1a">pick the winner?</text>
+  <line x1="320" y1="348" x2="418" y2="348" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="369.0" y="341" font-size="11" text-anchor="middle" fill="#555">yes</text>
+  <rect x="420" y="318" width="300" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="570.0" y="344.0" font-size="12" text-anchor="middle" fill="#1a1a1a">best-of-N: several tries,</text>
+  <text x="570.0" y="360.0" font-size="12" text-anchor="middle" fill="#1a1a1a">keep the one that passes</text>
+  <line x1="210" y1="390" x2="210" y2="406" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="222" y="403" font-size="11" text-anchor="start" fill="#555">no</text>
+  <polygon points="210,406 320,448 210,490 100,448" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="210" y="444" font-size="12" text-anchor="middle" fill="#1a1a1a">a judgment call</text>
+  <text x="210" y="460" font-size="12" text-anchor="middle" fill="#1a1a1a">(design, architecture)?</text>
+  <line x1="320" y1="448" x2="418" y2="448" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="369.0" y="441" font-size="11" text-anchor="middle" fill="#555">yes</text>
+  <rect x="420" y="418" width="300" height="60" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="570.0" y="444.0" font-size="12" text-anchor="middle" fill="#1a1a1a">council of models:</text>
+  <text x="570.0" y="460.0" font-size="12" text-anchor="middle" fill="#1a1a1a">propose, vote blind</text>
+  <line x1="210" y1="490" x2="210" y2="506" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="222" y="503" font-size="11" text-anchor="start" fill="#555">no</text>
+  <rect x="110" y="506" width="200" height="50" rx="10" fill="#bfe3c6" stroke="#6f9a7c" stroke-width="1.5"/>
+  <text x="210.0" y="527.5" font-size="12" text-anchor="middle" fill="#1a1a1a">one agent + a plan</text>
+  <text x="210.0" y="543.5" font-size="11" text-anchor="middle" fill="#444">sequential work: don't split it</text>
+  <rect x="40" y="574" width="680" height="44" rx="10" fill="#f3b9c0" stroke="#c07e89" stroke-width="1.5"/>
+  <text x="380" y="593" font-size="12" text-anchor="middle" fill="#1a1a1a">Whatever you picked: when quality matters, add a fresh-context VERIFIER (or a team of specialised reviewers).</text>
+  <text x="380" y="610" font-size="11" text-anchor="middle" fill="#444">If a coordinator briefs the helpers, have it pass the user's words through verbatim.</text>
+
+</svg>

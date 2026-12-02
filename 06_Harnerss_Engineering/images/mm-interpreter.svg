@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <text x="190" y="26" font-size="13" text-anchor="middle" fill="#1a1a1a" font-weight="600">Plain tool calls</text>
+  <text x="570" y="26" font-size="13" text-anchor="middle" fill="#1a1a1a" font-weight="600">One code turn (programmatic tool calling)</text>
+  <ellipse cx="110" cy="64" rx="52" ry="17" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="110" y="69" font-size="11" text-anchor="middle" fill="#1a1a1a">LLM turn 1</text>
+  <line x1="162" y1="64" x2="218" y2="64" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="220" y="48" width="130" height="32" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="285.0" y="60.0" font-size="11" text-anchor="middle" fill="#1a1a1a">tool 1 result</text>
+  <text x="285.0" y="75.0" font-size="11" text-anchor="middle" fill="#444">-&gt; back into context</text>
+  <line x1="110" y1="81" x2="110" y2="101" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <ellipse cx="110" cy="122" rx="52" ry="17" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="110" y="127" font-size="11" text-anchor="middle" fill="#1a1a1a">LLM turn 2</text>
+  <line x1="162" y1="122" x2="218" y2="122" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="220" y="106" width="130" height="32" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="285.0" y="118.0" font-size="11" text-anchor="middle" fill="#1a1a1a">tool 2 result</text>
+  <text x="285.0" y="133.0" font-size="11" text-anchor="middle" fill="#444">-&gt; back into context</text>
+  <line x1="110" y1="139" x2="110" y2="159" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <ellipse cx="110" cy="180" rx="52" ry="17" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="110" y="185" font-size="11" text-anchor="middle" fill="#1a1a1a">LLM turn 3</text>
+  <line x1="162" y1="180" x2="218" y2="180" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="220" y="164" width="130" height="32" rx="10" fill="#ffffff" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="285.0" y="176.0" font-size="11" text-anchor="middle" fill="#1a1a1a">tool 3 result</text>
+  <text x="285.0" y="191.0" font-size="11" text-anchor="middle" fill="#444">-&gt; back into context</text>
+  <line x1="110" y1="197" x2="110" y2="217" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <ellipse cx="110" cy="238" rx="52" ry="17" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="110" y="243" font-size="11" text-anchor="middle" fill="#1a1a1a">LLM turn 4</text>
+  <text x="190" y="300" font-size="11" text-anchor="middle" fill="#8a3b2a">4 model turns; every result passes through the window</text>
+  <ellipse cx="470" cy="64" rx="62" ry="20" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="470" y="62" font-size="11" text-anchor="middle" fill="#1a1a1a">LLM turn 1</text>
+  <text x="470" y="79" font-size="11" text-anchor="middle" fill="#444">writes a script</text>
+  <line x1="532" y1="64" x2="588" y2="64" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <rect x="590" y="44" width="150" height="150" rx="10" fill="#f8e3a3" stroke="#c9a94f" stroke-width="1.5"/>
+  <text x="665" y="66" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="600">interpreter</text>
+  <text x="665" y="92" font-size="11" text-anchor="middle" fill="#444">calls tool 1</text>
+  <text x="665" y="114" font-size="11" text-anchor="middle" fill="#444">calls tool 2</text>
+  <text x="665" y="136" font-size="11" text-anchor="middle" fill="#444">calls tool 3</text>
+  <text x="665" y="162" font-size="11" text-anchor="middle" fill="#2f6f3e">results stay here</text>
+  <text x="665" y="180" font-size="11" text-anchor="middle" fill="#2f6f3e">(never in the window)</text>
+  <path d="M665,194 L665,232 L532,232" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arw)"/>
+  <text x="600" y="250" font-size="11" text-anchor="middle" fill="#555">only the final string returns</text>
+  <ellipse cx="470" cy="232" rx="62" ry="20" fill="#bcd6f2" stroke="#6f93bd" stroke-width="1.5"/>
+  <text x="470" y="230" font-size="11" text-anchor="middle" fill="#1a1a1a">LLM turn 2</text>
+  <text x="470" y="247" font-size="11" text-anchor="middle" fill="#444">answers</text>
+  <text x="570" y="300" font-size="11" text-anchor="middle" fill="#8a3b2a">2 model turns - but writing code costs output tokens</text>
+
+</svg>
