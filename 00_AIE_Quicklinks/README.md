@@ -1,5 +1,7 @@
 # Quick links - AI Engineering
 
+**November 30, 2026 Update: We are deprecating this page. Please navigate to the Maven Syllabus interface to find slides, recordings, GitHub links, and feedback forms**
+
 Quick links are to help you **easily navigate individual session information** for `AI Engineering`!  
 
 | 📰 Session | ⏺️ Recording | 🖼️ Slides | 📝 Technical Challenge | 📁 Feedback |
@@ -9,10 +11,7 @@ Quick links are to help you **easily navigate individual session information** f
 | [Agent Harness](../03_The_Agent_Harness) | [Recording!](https://us02web.zoom.us/rec/share/4wHGDjwfuUd_lcrvMkLqQnl5tMH5sR-tZcVcgZNAgWEbY3itbPhiRyxS0BLSijQV.jjzjMPXlpBXqZ2lo) <br> passcode: `D0?ns*X0` | [Slides](https://canva.link/q76alw9szgdnur7) |    [TC 2](../00_Technical_Challenges/Week%202/README.md)      |  [11/16](https://forms.gle/ZczjQE5FaTKygmae8) |
 | [Agentic Search](../04_Agentic_Search) | [Recording!](https://us02web.zoom.us/rec/share/eM7WW2jyv4WhpacdaGR2gUREvOOQ3XgQu1AvY2GpEF8SYF-YXygxa6hfaPNZ5LSG.pltdWHk3wH4Hfqfx) <br> passcode: `xz5Y7@K3` | [Slides](https://canva.link/6nh2ti5yk7qvg6k) |    [TC 2](../00_Technical_Challenges/Week%202/README.md)      |  [11/18](https://forms.gle/ELBR8eLQ8N1tFSyAA) |
 
-
-
-https://us02web.zoom.us/rec/share/eM7WW2jyv4WhpacdaGR2gUREvOOQ3XgQu1AvY2GpEF8SYF-YXygxa6hfaPNZ5LSG.pltdWHk3wH4Hfqfx 
-Passcode: xz5Y7@K3
+Please find all the remaining recordings directly in Maven here: https://maven.com/aimakerspace/ai-eng-bootcamp/11/home
 
 ## Initial Setup
 1. [Environment Setup — **start here**](../00_Docs/Prerequisites/Initial_Setup/README.md)
