@@ -22,15 +22,19 @@ Reference: Deep Agents notebook, Task 2 (TodoListMiddleware), Task 6
 """
 
 from __future__ import annotations
-
 from pathlib import Path
+from langchain.agents.middleware import TodoListMiddleware, SummarizationMiddleware, ContextEditingMiddleware, ClearToolUsesEdit
+from deepagents import create_deep_agent
 
 from .knowledge import make_guide_tool
 from .memory import build_store, make_memory_tools
 from .models import coordinator_model, make_backend, worker_model
 from .subagents import build_specialists
+from .tools import build_web_search_tool
 
-SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
+# SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
+SKILLS_DIR = str((Path(__file__).parent.parent).absolute())
+
 
 SYSTEM_PROMPT = """You are the Pocket Wellness Coach - a deep agent running a \
 30-Day Wellness Challenge for the user.
@@ -71,7 +75,15 @@ def build_middleware(worker) -> list:
         loop. Copy the stack from Deep Agents Task 6 and pick your own
         ``trigger`` / ``keep`` numbers - then justify them in DECISIONS.md.
     """
-    raise NotImplementedError("agent.py: implement build_middleware (Pillars ①②)")
+    return [
+        TodoListMiddleware(),
+        SummarizationMiddleware(
+            model=worker, 
+            trigger=("tokens", 6000), 
+            keep=("messages", 14)),
+        ContextEditingMiddleware(
+            edits=[ClearToolUsesEdit(trigger=6000, keep=3)]),
+    ]
 
 
 def build_wellness_agent(user_id: str = "sam"):
@@ -102,4 +114,15 @@ def build_wellness_agent(user_id: str = "sam"):
         only through the two memory tools that close over it, so build the store
         once here and pass its tools in ``tools=``.
     """
-    raise NotImplementedError("agent.py: implement build_wellness_agent (capstone)")
+    web_search_tool = build_web_search_tool()
+
+    return create_deep_agent(
+        model=coordinator_model(),
+        backend=make_backend(SKILLS_DIR),
+        tools=[make_guide_tool(), web_search_tool, *make_memory_tools(build_store(), user_id)],
+        subagents=build_specialists(worker_model(), 
+                                    tools=[make_guide_tool(), web_search_tool]),
+        skills=["/skills/"],
+        middleware=build_middleware(worker_model()),
+        system_prompt=SYSTEM_PROMPT
+    )
