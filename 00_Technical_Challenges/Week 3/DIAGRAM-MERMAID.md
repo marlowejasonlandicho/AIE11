@@ -1,5 +1,4 @@
 ```mermaid
-
 ---
 title: TECHNICAL CHALLENGE WEEK 3 - Diagram
 ---
