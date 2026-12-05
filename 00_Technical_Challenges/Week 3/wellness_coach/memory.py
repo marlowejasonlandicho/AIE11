@@ -18,14 +18,70 @@ then write your own - pasting them in is not the assignment.
 
 from __future__ import annotations
 import uuid
+import os
 from langchain_core.tools import tool
 
 from langchain_openai import OpenAIEmbeddings
 from langgraph.store.memory import InMemoryStore
 
+from langchain.embeddings import init_embeddings
+from langgraph.store.postgres import PostgresStore
+
+from typing import Optional
+from psycopg.rows import dict_row
+from psycopg_pool import ConnectionPool
+from langgraph.store.postgres import PostgresStore
+
 EMBED_MODEL = "text-embedding-3-small"
 EMBED_DIMS = 1536
 
+_pool: Optional[ConnectionPool] = None
+_store: Optional[PostgresStore] = None
+
+def init_store(db_uri: str, index_config: dict | None = None) -> PostgresStore:
+    """Call once at application startup to initialize the PostgresStore. Create the long-term memory PostgresStore, with semantic (embedding) search on.
+    Returns:
+        A ``PostgresStore`` configured with an ``index`` of ``{"embed": <an
+        OpenAIEmbeddings over EMBED_MODEL>, "dims": EMBED_DIMS}``.
+    """
+    global _pool, _store
+
+    # Configure index for semantic search (omit 'index' if you only need exact/filter lookups)
+    index_config = {
+        "dims": EMBED_DIMS,
+        "embed": init_embeddings(model=f"openai:{EMBED_MODEL}"),
+        "fields": ["preferences", "text"], 
+    }
+
+    if _store is None:
+        _pool = ConnectionPool(
+            conninfo=db_uri,
+            max_size=20,
+            kwargs={"autocommit": True, "row_factory": dict_row},
+        )
+        _store = PostgresStore(_pool, index=index_config)
+        _store.setup()
+        
+    return _store
+
+def close_store() -> None:
+    """Call on application shutdown."""
+    global _pool, _store
+    if _pool is not None:
+        _pool.close()
+        _pool = None
+        _store = None
+
+def build_postgres_store() -> PostgresStore:
+    """Retrieve the initialized PostgresStore.
+    Returns:
+        A ``PostgresStore`` configured with an ``index`` of ``{"embed": <an
+        OpenAIEmbeddings over EMBED_MODEL>, "dims": EMBED_DIMS}``.
+    """
+    if _store is None:
+        return init_store(os.environ["POSTGRES_URL"])
+    
+    return _store
 
 def build_store() -> InMemoryStore:
     """Create the long-term memory store, with semantic (embedding) search on.

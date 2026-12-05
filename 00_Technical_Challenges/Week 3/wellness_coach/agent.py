@@ -27,7 +27,7 @@ from langchain.agents.middleware import TodoListMiddleware, SummarizationMiddlew
 from deepagents import create_deep_agent
 
 from .knowledge import make_guide_tool
-from .memory import build_store, make_memory_tools
+from .memory import build_store, build_postgres_store, make_memory_tools
 from .models import coordinator_model, make_backend, worker_model
 from .subagents import build_specialists
 from .tools import build_web_search_tool
@@ -35,24 +35,26 @@ from .tools import build_web_search_tool
 # SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
 SKILLS_DIR = str((Path(__file__).parent.parent).absolute())
 
-
 SYSTEM_PROMPT = """You are the Pocket Wellness Coach - a deep agent running a \
 30-Day Wellness Challenge for the user.
 
+user_id: {user_id}
+
 WORKFLOW for any non-trivial request:
 1. recall_preferences to load what you already know about the user.
-2. write_todos to lay out the steps, and keep it updated as you work.
+2. write_todos to lay out the steps, and keep it updated as you work. Prefix the file name with the user_id to avoid collisions if multiple users run the challenge in the same workspace.
 3. Delegate domain work to your specialists via the task tool instead of doing
    it all yourself.
-4. Follow a skill's SKILL.md when the request matches one.
+4. Follow a skill's SKILL.md when the request matches one. When the skill assumes a file name, prefix it with the user_id to avoid collisions if multiple users run the challenge in the same workspace.
 5. Offload long outputs - the 30-day plan, each daily check-in, the weekly
-   report - to their own files in the workspace so the chat stays focused.
+   report - to their own files in the workspace so the chat stays focused. Prefix the file name with the user_id to avoid collisions if multiple users run the challenge in the same workspace.
 6. remember_preference whenever the user shares a durable goal, constraint,
    injury, allergy, or preference.
 7. Finish with a short summary and the list of files you wrote.
 
-The user is Sam, who has a bad knee (no high-impact work) and a peanut allergy."""
-
+NOTE:
+If user_id is sam, he has a bad knee (no high-impact work) and a peanut allergy.
+Other user_ids may have different constraints, so the coach must always check the user_id and apply the correct constraints."""
 
 def build_middleware(worker) -> list:
     """Return the middleware stack - Pillars ① (planning) and ② (context).
@@ -119,10 +121,10 @@ def build_wellness_agent(user_id: str = "sam"):
     return create_deep_agent(
         model=coordinator_model(),
         backend=make_backend(SKILLS_DIR),
-        tools=[make_guide_tool(), web_search_tool, *make_memory_tools(build_store(), user_id)],
-        subagents=build_specialists(worker_model(), 
-                                    tools=[make_guide_tool(), web_search_tool]),
+        tools=[make_guide_tool(), web_search_tool, *make_memory_tools(build_postgres_store(), user_id)],
+        subagents=build_specialists(worker_model(), tools=[make_guide_tool(), web_search_tool]),
         skills=["/skills/"],
         middleware=build_middleware(worker_model()),
-        system_prompt=SYSTEM_PROMPT
+        system_prompt=SYSTEM_PROMPT.format(user_id=user_id)
+        # system_prompt=SYSTEM_PROMPT
     )

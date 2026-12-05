@@ -15,6 +15,8 @@ dependencies = [
     # optional second (web) source - needs TAVILY_API_KEY
     "langchain-tavily>=0.2.0",
     "python-dotenv>=1.2.4",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "psycopg[binary,pool]>=3.3.9",
 ]
 
 # Add a dependency with:  uv add <package>

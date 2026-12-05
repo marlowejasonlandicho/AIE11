@@ -9,29 +9,30 @@ decisions you made across the whole bootcamp.
 
 **What I changed**
 
-> One sentence. Your Step 4 augmentation (durable store, a tool/web-call budget,
-> a checkpointer for short-term memory, a real retriever, the `mda` CLI, …).
+> I use a durable PostgreSQL store to persist user preferences. This enables the harness to recall those settings from PostgresStore on every run and can survive application restarts.
 
 **Why**
 
-> Which of your test interactions it fixed, and the before/after - not a mood, an
-> observation. ("Before: on a restart the coach re-asked my allergy. After: it
-> recalled it from SQLite.")
+> It fixed 2 things: 1 - The User's preferences survives restarts of the app. 2 - I can tell the harness to add as many preferences that I want and it will recall it every run.
 
 **What would change my mind**
 
-> The condition under which you would undo it.
+> The lack of infrastructure to support a persistent storage.
 
 ---
 
 ## Spawn vs. route: why a deep agent? (answer this one too)
 
 **The call:** Session 6 showed two routes to the same idea - a **deep agent** that
-*spawns* subagents (the library manages their context), and a LangGraph **team** with a
-**supervisor** that *routes* to specialists (you wire every edge). You built the spawn
+_spawns_ subagents (the library manages their context), and a LangGraph **team** with a
+**supervisor** that _routes_ to specialists (you wire every edge). You built the spawn
 version.
 
 > In two or three lines: for this 30-day coach, what did spawning buy you over an
 > explicit routed team, and where - if anywhere - would the routed version have been the
 > better call? (If you built the supervisor version as your augmentation, answer it the
 > other way round.)
+
+> Spawning subagents allows me to dynamically adapt logic at runtime, while routing to specialists guarantees predictable execution.
+> Spawning subagents on the fly allows scalability (at a cost though) to unpredictable task.
+> Routing to specialist is the better call when workflows follow known, repeatable paths where you want deterministic behavior and controlled token budgets.
