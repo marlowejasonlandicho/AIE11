@@ -1,0 +1,24 @@
+[project]
+name = "coach-retrieval-app"
+version = "0.1.0"
+description = "Technical Challenge 4: build, evaluate and improve the Pocket Wellness Coach's retrieval pipeline"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    # retrieval (Session 8) - BM25, hybrid, cross-encoder rerank
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=3.0",   # BAAI/bge-reranker-v2-m3 cross-encoder (local)
+    # evaluation (Session 7) - the judged metrics
+    "deepeval>=2.0",
+    # the agent + embeddings + dense baseline
+    "langchain>=1.5.0",
+    "langchain-openai>=1.7.4",
+    "openai>=3.50.0",
+    "numpy>=1.26",
+    "python-dotenv>=1.2.4",
+]
+
+# Add a dependency with:  uv add <package>
+# Step 4 augmentations may need one, for example:
+#   langchain-qdrant     (swap the numpy dense baseline for a real vector DB)
+#   deepeval             (already in; the FaithfulnessMetric + a safety gate are the answer-level stretch)

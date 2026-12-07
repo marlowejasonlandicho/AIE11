@@ -1,0 +1,7 @@
+# run artifact written by Task 14 (regenerated on every run)
+evals_baseline.json
+images/__pycache__/
+
+# DeepEval caches and run data (machine-generated, regenerated on every run)
+.deepeval/
+.deepeval-cache.json
