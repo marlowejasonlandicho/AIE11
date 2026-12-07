@@ -5,3 +5,7 @@ images/__pycache__/
 # DeepEval caches and run data (machine-generated, regenerated on every run)
 .deepeval/
 .deepeval-cache.json
+
+# Add this line to ignore the Qdrant storage directory
+qdrant_storage
+
