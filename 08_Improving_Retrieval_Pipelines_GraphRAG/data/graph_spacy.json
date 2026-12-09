@@ -1,0 +1,8834 @@
+[
+ {
+  "subject": "article 6(1",
+  "relation": "co_occurs_with",
+  "object": "article 112 apply",
+  "source": "Article 2",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 57",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 2",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 2",
+  "subj_type": "GPE",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 2",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 10(5",
+  "source": "Article 2",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 59 of this regulation",
+  "source": "Article 2",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 10(5",
+  "relation": "co_occurs_with",
+  "object": "article 59 of this regulation",
+  "source": "Article 2",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 2(1",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 2",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "inter alia",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 9(1",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 2(1",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 2",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "inter alia",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 9(1",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 2(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 2",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "inter alia",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 9(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2(1",
+  "relation": "co_occurs_with",
+  "object": "article 2",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2(1",
+  "relation": "co_occurs_with",
+  "object": "inter alia",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 2(1",
+  "relation": "co_occurs_with",
+  "object": "article 9(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2(1",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2(1",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2",
+  "relation": "co_occurs_with",
+  "object": "inter alia",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 2",
+  "relation": "co_occurs_with",
+  "object": "article 9(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 2",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "inter alia",
+  "relation": "co_occurs_with",
+  "object": "article 9(1",
+  "source": "Article 3",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "inter alia",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "inter alia",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 9(1",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 9(1",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 10 of directive",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 3",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "cctv",
+  "relation": "co_occurs_with",
+  "object": "annex ii",
+  "source": "Article 5",
+  "subj_type": "ORG",
+  "obj_type": "EVENT"
+ },
+ {
+  "subject": "point (h",
+  "relation": "co_occurs_with",
+  "object": "article 9 of regulation",
+  "source": "Article 5",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 27",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 5",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "annex i. 2",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the european artificial intelligence board",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the \u2018board\u2019",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 96",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european artificial intelligence board",
+  "relation": "co_occurs_with",
+  "object": "the \u2018board\u2019",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european artificial intelligence board",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european artificial intelligence board",
+  "relation": "co_occurs_with",
+  "object": "article 96",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the \u2018board\u2019",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the \u2018board\u2019",
+  "relation": "co_occurs_with",
+  "object": "article 96",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "article 96",
+  "source": "Article 6",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 6",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 6",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 7",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 7",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 7",
+  "subj_type": "LAW",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 7",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 7",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 7",
+  "subj_type": "PRODUCT",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section a",
+  "relation": "co_occurs_with",
+  "object": "annex i.",
+  "source": "Article 8",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 11",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex iv",
+  "source": "Article 11",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex iv",
+  "source": "Article 11",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 79(1",
+  "relation": "co_occurs_with",
+  "object": "article 72",
+  "source": "Article 12",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 79(1",
+  "relation": "co_occurs_with",
+  "object": "article 26(5",
+  "source": "Article 12",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 72",
+  "relation": "co_occurs_with",
+  "object": "article 26(5",
+  "source": "Article 12",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 14(5",
+  "source": "Article 12",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 15",
+  "relation": "co_occurs_with",
+  "object": "article 9(2",
+  "source": "Article 13",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 14",
+  "relation": "co_occurs_with",
+  "object": "article 12",
+  "source": "Article 13",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 17",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 18",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 19",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 18",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 19",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "article 19",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 18",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 19",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 48",
+  "source": "Article 16",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 48",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 48",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 48",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 49(1",
+  "relation": "co_occurs_with",
+  "object": "article 20",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(1",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 20",
+  "relation": "co_occurs_with",
+  "object": "directives",
+  "source": "Article 16",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 9",
+  "source": "Article 17",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 72",
+  "source": "Article 17",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 17",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 9",
+  "relation": "co_occurs_with",
+  "object": "article 72",
+  "source": "Article 17",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 9",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 17",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 72",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 17",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 17",
+  "source": "Article 18",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 18",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 18",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 79(1",
+  "relation": "co_occurs_with",
+  "object": "article 44",
+  "source": "Article 20",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 11",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 74(10",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 12(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 74(10",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 12(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(10",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(10",
+  "relation": "co_occurs_with",
+  "object": "article 12(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(10",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 12(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 12(1",
+  "relation": "co_occurs_with",
+  "object": "article 49(1",
+  "source": "Article 22",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 11",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "annex iv",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43",
+  "relation": "co_occurs_with",
+  "object": "article 22(1",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "annex iv",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11",
+  "relation": "co_occurs_with",
+  "object": "article 22(1",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iv",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 23",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iv",
+  "relation": "co_occurs_with",
+  "object": "article 22(1",
+  "source": "Article 23",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 22(1",
+  "source": "Article 23",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 16",
+  "source": "Article 24",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 23(3",
+  "source": "Article 24",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 23(3",
+  "source": "Article 24",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 6",
+  "source": "Article 25",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section a of annex",
+  "relation": "co_occurs_with",
+  "object": "article 16",
+  "source": "Article 25",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "paragraphs 2",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 25",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 26",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 13 of this regulation",
+  "relation": "co_occurs_with",
+  "object": "article 35 of regulation",
+  "source": "Article 26",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 13 of this regulation",
+  "relation": "co_occurs_with",
+  "object": "article 27 of directive",
+  "source": "Article 26",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 35 of regulation",
+  "relation": "co_occurs_with",
+  "object": "article 27 of directive",
+  "source": "Article 26",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 9 of regulation",
+  "relation": "co_occurs_with",
+  "object": "article 10 of directive (",
+  "source": "Article 26",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(2",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 27",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "article 35 of regulation",
+  "source": "Article 27",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "article 27 of directive",
+  "source": "Article 27",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 35 of regulation",
+  "relation": "co_occurs_with",
+  "object": "article 27 of directive",
+  "source": "Article 27",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 27",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 30",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 29(2",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 30",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 29(2",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 30",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 30",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 29(3",
+  "source": "Article 30",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 29(2",
+  "relation": "co_occurs_with",
+  "object": "article 29(3",
+  "source": "Article 30",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the official journal of the european union",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 32",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 30(2",
+  "source": "Article 36",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 36",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the member state",
+  "source": "Article 36",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "the member state",
+  "source": "Article 36",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 37",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 37",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 78",
+  "source": "Article 37",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "article 78",
+  "source": "Article 37",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 39",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "chapter v, sections 2",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 10 of regulation",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 10 of regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 10 of regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 10 of regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter v, sections 2",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "chapter v, sections 2",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter",
+  "relation": "co_occurs_with",
+  "object": "chapter v, sections 2",
+  "source": "Article 40",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 40",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 40",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 40",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 24 of regulation",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "article 24 of regulation",
+  "source": "Article 40",
+  "subj_type": "NORP",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "articles 5",
+  "source": "Article 40",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "sections 2",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "FAC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the official journal of the european union",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "sections 2",
+  "source": "Article 41",
+  "subj_type": "LAW",
+  "obj_type": "FAC"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 41",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 41",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "the official journal of the european union",
+  "source": "Article 41",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "sections 2",
+  "relation": "co_occurs_with",
+  "object": "article 10(1",
+  "source": "Article 41",
+  "subj_type": "FAC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "sections 2",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 41",
+  "subj_type": "FAC",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "sections 2",
+  "relation": "co_occurs_with",
+  "object": "the official journal of the european union",
+  "source": "Article 41",
+  "subj_type": "FAC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 10(1",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 41",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 10(1",
+  "relation": "co_occurs_with",
+  "object": "the official journal of the european union",
+  "source": "Article 41",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "the official journal of the european union",
+  "source": "Article 41",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 67",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 22 of regulation",
+  "source": "Article 41",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the official journal of the european union",
+  "relation": "co_occurs_with",
+  "object": "article 15 of this regulation",
+  "source": "Article 42",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 40",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 41",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 40",
+  "relation": "co_occurs_with",
+  "object": "article 41",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 74(8",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 31(4",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section a of annex",
+  "relation": "co_occurs_with",
+  "object": "article 41",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section a of annex",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section a of annex",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 41",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annexes vi",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annexes vi",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 43",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 43",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 44",
+  "subj_type": "PERSON",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 46",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 46",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 46",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "section a of annex",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 46",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 47",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 47",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 47",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 49",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(3",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 49",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 49",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 49",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "annex viii",
+  "source": "Article 49",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "annex ix",
+  "source": "Article 49",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex viii",
+  "relation": "co_occurs_with",
+  "object": "annex ix",
+  "source": "Article 49",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 74(8",
+  "source": "Article 49",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "paragraphs 1 to 4",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 50",
+  "subj_type": "PERSON",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "paragraphs 1 to 4",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 50",
+  "subj_type": "PERSON",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 50",
+  "subj_type": "LOC",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 56",
+  "source": "Article 50",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 98(2",
+  "source": "Article 50",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v \u2014 general-purpose ai models",
+  "relation": "co_occurs_with",
+  "object": "section 1",
+  "source": "Article 50",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex xiii",
+  "source": "Article 51",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 51",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 51(1",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 52",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 90(1",
+  "source": "Article 52",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex xiii",
+  "source": "Article 52",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 90(1",
+  "relation": "co_occurs_with",
+  "object": "annex xiii",
+  "source": "Article 52",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 52",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 52",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex xiii",
+  "source": "Article 52",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 97",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 52",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "annex xiii",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 52",
+  "subj_type": "PERSON",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 52",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex xi",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 53",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 4(3",
+  "source": "Article 53",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 53",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 53",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 53",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex xi",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 53",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex xi",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 53",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 53",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97(2",
+  "source": "Article 53",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annexes xi",
+  "source": "Article 53",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "xii",
+  "source": "Article 53",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 97(2",
+  "relation": "co_occurs_with",
+  "object": "annexes xi",
+  "source": "Article 53",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 97(2",
+  "relation": "co_occurs_with",
+  "object": "xii",
+  "source": "Article 53",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annexes xi",
+  "relation": "co_occurs_with",
+  "object": "xii",
+  "source": "Article 53",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex xi",
+  "relation": "co_occurs_with",
+  "object": "article 53",
+  "source": "Article 54",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex xi",
+  "relation": "co_occurs_with",
+  "object": "article 55",
+  "source": "Article 54",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex xi",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 54",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 53",
+  "relation": "co_occurs_with",
+  "object": "article 55",
+  "source": "Article 54",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 53",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 54",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 55",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 54",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 55",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 56",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 53(1",
+  "source": "Article 56",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 53(1",
+  "source": "Article 56",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 56",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european data protection",
+  "relation": "co_occurs_with",
+  "object": "chapter",
+  "source": "Article 57",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 57",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 78",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 57",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 78",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 57",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 57",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "the board of the",
+  "source": "Article 57",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 57",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 95",
+  "source": "Article 58",
+  "subj_type": "WORK_OF_ART",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 58",
+  "subj_type": "WORK_OF_ART",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 58",
+  "subj_type": "WORK_OF_ART",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european data protection",
+  "source": "Article 58",
+  "subj_type": "WORK_OF_ART",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 95",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 58",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 95",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 58",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 95",
+  "relation": "co_occurs_with",
+  "object": "the european data protection",
+  "source": "Article 58",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 58",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "the european data protection",
+  "source": "Article 58",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "the european data protection",
+  "source": "Article 58",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 59",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 35 of regulation",
+  "source": "Article 59",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 39 of regulation",
+  "source": "Article 59",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 59",
+  "subj_type": "LOC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 59",
+  "subj_type": "LOC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 35 of regulation",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 39 of regulation",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 35 of regulation",
+  "relation": "co_occurs_with",
+  "object": "article 39 of regulation",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 35 of regulation",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 35 of regulation",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 39 of regulation",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 39 of regulation",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 59",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 59",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union or national law",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 59",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 60",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 60",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union or national",
+  "relation": "co_occurs_with",
+  "object": "annex i. 2",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "annex ix",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "article 49(4",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "article 49(5",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "article 13",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "article 71(4",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex ix",
+  "relation": "co_occurs_with",
+  "object": "article 49(4",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex ix",
+  "relation": "co_occurs_with",
+  "object": "article 49(5",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex ix",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex ix",
+  "relation": "co_occurs_with",
+  "object": "article 13",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex ix",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "annex ix",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "article 49(5",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "article 13",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(5",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 49(5",
+  "relation": "co_occurs_with",
+  "object": "article 13",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(5",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "article 49(5",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 13",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 13",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "article 13",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 61",
+  "source": "Article 60",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 75",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 60",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 60",
+  "relation": "co_occurs_with",
+  "object": "article 60(4",
+  "source": "Article 61",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "sme",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 62",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 62",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 62",
+  "subj_type": "ORG",
+  "obj_type": "WORK_OF_ART"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 62",
+  "subj_type": "ORG",
+  "obj_type": "WORK_OF_ART"
+ },
+ {
+  "subject": "recommendation 2003/361/",
+  "relation": "co_occurs_with",
+  "object": "article 17 of this regulation",
+  "source": "Article 63",
+  "subj_type": "EVENT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter vii",
+  "relation": "co_occurs_with",
+  "object": "section 1",
+  "source": "Article 63",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 64",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 64",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 64",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "a european artificial intelligence board",
+  "relation": "co_occurs_with",
+  "object": "the \u2018board",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "board\u2019s",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "national and union",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board\u2019s",
+  "relation": "co_occurs_with",
+  "object": "article 66",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board\u2019s",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 66",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 65",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "board\u2019s",
+  "source": "Article 65",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chair",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "adco",
+  "relation": "co_occurs_with",
+  "object": "article 30 of regulation",
+  "source": "Article 65",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chair",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 65",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 74(11",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 46",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 112",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 74(11",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 46",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 112",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 46",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 112",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 46",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 112",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "article 112",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 46",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 112",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "article 73",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 112",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 73",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 71",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LOC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "european",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "NORP"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 66",
+  "subj_type": "NORP",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "NORP",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "NORP",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "NORP",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "european",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "NORP",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 7",
+  "source": "Article 66",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "PERSON",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 7",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 7",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 7",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 66",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the fundamental rights agency",
+  "relation": "co_occurs_with",
+  "object": "enisa",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the fundamental rights agency",
+  "relation": "co_occurs_with",
+  "object": "the european committee for standardization",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the fundamental rights agency",
+  "relation": "co_occurs_with",
+  "object": "cen",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the fundamental rights agency",
+  "relation": "co_occurs_with",
+  "object": "the european committee for electrotechnical standardization",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the fundamental rights agency",
+  "relation": "co_occurs_with",
+  "object": "the european telecommunications standards institute",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the fundamental rights agency",
+  "relation": "co_occurs_with",
+  "object": "etsi",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "enisa",
+  "relation": "co_occurs_with",
+  "object": "the european committee for standardization",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "enisa",
+  "relation": "co_occurs_with",
+  "object": "cen",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "enisa",
+  "relation": "co_occurs_with",
+  "object": "the european committee for electrotechnical standardization",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "enisa",
+  "relation": "co_occurs_with",
+  "object": "the european telecommunications standards institute",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "enisa",
+  "relation": "co_occurs_with",
+  "object": "etsi",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european committee for standardization",
+  "relation": "co_occurs_with",
+  "object": "cen",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european committee for standardization",
+  "relation": "co_occurs_with",
+  "object": "the european committee for electrotechnical standardization",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european committee for standardization",
+  "relation": "co_occurs_with",
+  "object": "the european telecommunications standards institute",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european committee for standardization",
+  "relation": "co_occurs_with",
+  "object": "etsi",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "cen",
+  "relation": "co_occurs_with",
+  "object": "the european committee for electrotechnical standardization",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "cen",
+  "relation": "co_occurs_with",
+  "object": "the european telecommunications standards institute",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "cen",
+  "relation": "co_occurs_with",
+  "object": "etsi",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european committee for electrotechnical standardization",
+  "relation": "co_occurs_with",
+  "object": "the european telecommunications standards institute",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european committee for electrotechnical standardization",
+  "relation": "co_occurs_with",
+  "object": "etsi",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european telecommunications standards institute",
+  "relation": "co_occurs_with",
+  "object": "etsi",
+  "source": "Article 67",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 68",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 90",
+  "source": "Article 68",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 74(11",
+  "source": "Article 68",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 68",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 81",
+  "source": "Article 68",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 90",
+  "relation": "co_occurs_with",
+  "object": "article 74(11",
+  "source": "Article 68",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 90",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 68",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 90",
+  "relation": "co_occurs_with",
+  "object": "article 81",
+  "source": "Article 68",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 68",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 74(11",
+  "relation": "co_occurs_with",
+  "object": "article 81",
+  "source": "Article 68",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 81",
+  "source": "Article 68",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 69",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union ai",
+  "source": "Article 69",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 84",
+  "source": "Article 69",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 69",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "union ai",
+  "source": "Article 69",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 84",
+  "source": "Article 69",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 69",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union ai",
+  "relation": "co_occurs_with",
+  "object": "article 84",
+  "source": "Article 69",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union ai",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 69",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 84",
+  "relation": "co_occurs_with",
+  "object": "article",
+  "source": "Article 69",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 70",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 70",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 6(2",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "articles 49",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 6(3",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 6(4",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 6(2",
+  "source": "Article 71",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "articles 49",
+  "source": "Article 71",
+  "subj_type": "GPE",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 6(3",
+  "source": "Article 71",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 6(4",
+  "source": "Article 71",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(2",
+  "relation": "co_occurs_with",
+  "object": "articles 49",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 6(2",
+  "relation": "co_occurs_with",
+  "object": "article 6(3",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(2",
+  "relation": "co_occurs_with",
+  "object": "article 6(4",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(2",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "articles 49",
+  "relation": "co_occurs_with",
+  "object": "article 6(3",
+  "source": "Article 71",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "articles 49",
+  "relation": "co_occurs_with",
+  "object": "article 6(4",
+  "source": "Article 71",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "articles 49",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(3",
+  "relation": "co_occurs_with",
+  "object": "article 6(4",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(3",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(4",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "section c of annex",
+  "relation": "co_occurs_with",
+  "object": "article 49(3",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "article 60(4",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 49(4",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 60(4",
+  "relation": "co_occurs_with",
+  "object": "article 49",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 60",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 71",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter ix",
+  "relation": "co_occurs_with",
+  "object": "section 1",
+  "source": "Article 71",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 72",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 3",
+  "relation": "co_occurs_with",
+  "object": "article 77(1",
+  "source": "Article 73",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulations",
+  "relation": "co_occurs_with",
+  "object": "article 3",
+  "source": "Article 73",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulations",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 73",
+  "subj_type": "PERSON",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 3",
+  "relation": "co_occurs_with",
+  "object": "the member states",
+  "source": "Article 73",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 34(4",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 74",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "annex i. 4",
+  "source": "Article 74",
+  "subj_type": "GPE",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "article 14 of regulation",
+  "relation": "co_occurs_with",
+  "object": "article 14(4",
+  "source": "Article 74",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "directive 2013/36/eu",
+  "relation": "co_occurs_with",
+  "object": "the single supervisory",
+  "source": "Article 74",
+  "subj_type": "LAW",
+  "obj_type": "FAC"
+ },
+ {
+  "subject": "directive 2013/36/eu",
+  "relation": "co_occurs_with",
+  "object": "the european central bank",
+  "source": "Article 74",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "directive 2013/36/eu",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 74",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "the single supervisory",
+  "relation": "co_occurs_with",
+  "object": "the european central bank",
+  "source": "Article 74",
+  "subj_type": "FAC",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the single supervisory",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 74",
+  "subj_type": "FAC",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "the european central bank",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 74",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 74",
+  "subj_type": "GPE",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "the european data protection",
+  "relation": "co_occurs_with",
+  "object": "the court of justice of the european union",
+  "source": "Article 74",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 74",
+  "subj_type": "PRODUCT",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 74",
+  "subj_type": "PRODUCT",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 74",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 9 of regulation",
+  "source": "Article 74",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 74",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 75",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 58",
+  "relation": "co_occurs_with",
+  "object": "article 60",
+  "source": "Article 76",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 77",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union or national law",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 5 of directive",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union or national law",
+  "relation": "co_occurs_with",
+  "object": "article 5 of directive",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union or national law",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "union or national law",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5 of directive",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 78",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5 of directive",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 78",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "paragraphs 1",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 78",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "paragraphs 1",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 78",
+  "subj_type": "PERSON",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 78",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 79",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 79",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 79",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 79",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 79",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 79",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(3",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 80",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 80",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 99",
+  "source": "Article 80",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 99",
+  "source": "Article 80",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11 of regulation",
+  "relation": "co_occurs_with",
+  "object": "article 71 of this regulation",
+  "source": "Article 80",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 79(5",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 81",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 79(5",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 81",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 79(5",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 81",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 81",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 81",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 81",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 81",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 11 of regulation",
+  "source": "Article 81",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 79",
+  "relation": "co_occurs_with",
+  "object": "article 77(1",
+  "source": "Article 82",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 82",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 48",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 83",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 48",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 83",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47",
+  "relation": "co_occurs_with",
+  "object": "article 71",
+  "source": "Article 83",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "union ai",
+  "source": "Article 84",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 21(6",
+  "source": "Article 84",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union ai",
+  "relation": "co_occurs_with",
+  "object": "article 21(6",
+  "source": "Article 84",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union ai",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 84",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 84",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article shall",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 86",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "chapter v",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 94",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v",
+  "relation": "co_occurs_with",
+  "object": "article 94",
+  "source": "Article 88",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "treaties",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "treaties",
+  "source": "Article 88",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "treaties",
+  "source": "Article 88",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 75(3",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 88",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 51",
+  "source": "Article 90",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 90",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 90",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 90",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "articles 91 to 94",
+  "source": "Article 90",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "articles 53 and",
+  "source": "Article 91",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 68(2",
+  "source": "Article 91",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 92",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 91",
+  "source": "Article 92",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "article 90(1",
+  "source": "Article 92",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 91",
+  "source": "Article 92",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "article 90(1",
+  "source": "Article 92",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 91",
+  "relation": "co_occurs_with",
+  "object": "article 90(1",
+  "source": "Article 92",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 68",
+  "source": "Article 92",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 92",
+  "source": "Article 93",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter x",
+  "relation": "co_occurs_with",
+  "object": "guidelines",
+  "source": "Article 94",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "member states",
+  "source": "Article 95",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 95",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 95",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 95",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "member states",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 95",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 25",
+  "source": "Article 96",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 96",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 96",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 96",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 25",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 96",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 25",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 96",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 25",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 96",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 96",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 96",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 50",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 96",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 96",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the member states",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 96",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the ai office",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 96",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 7(1",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 11(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 43(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 47(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 51(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 52(4",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "article 11(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "article 43(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "article 47(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "article 51(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "article 52(4",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "article 43(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "article 47(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "article 51(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "article 52(4",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "article 47(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "article 51(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "article 52(4",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 47(5",
+  "relation": "co_occurs_with",
+  "object": "article 51(3",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47(5",
+  "relation": "co_occurs_with",
+  "object": "article 52(4",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47(5",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 47(5",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 51(3",
+  "relation": "co_occurs_with",
+  "object": "article 52(4",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 51(3",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 51(3",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 52(4",
+  "relation": "co_occurs_with",
+  "object": "article 53(5",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 52(4",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 53(5",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 6(6",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 7(1",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 11(3",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 43(5",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 47(5",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 47(5",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 51(3",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 51(3",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 52(4",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 52(4",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 53(5",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 53(5",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the interinstitutional agreement",
+  "source": "Article 97",
+  "subj_type": "ORG",
+  "obj_type": "EVENT"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "better law-making",
+  "source": "Article 97",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the interinstitutional agreement",
+  "relation": "co_occurs_with",
+  "object": "better law-making",
+  "source": "Article 97",
+  "subj_type": "EVENT",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 97",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 97",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 99",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 96",
+  "source": "Article 99",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 96",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "eur",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 16",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 22",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 23",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 24",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 26",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 22",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 23",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 24",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 26",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 16",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 23",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 24",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 26",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 23",
+  "relation": "co_occurs_with",
+  "object": "article 24",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 23",
+  "relation": "co_occurs_with",
+  "object": "article 26",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 23",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 23",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 23",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 23",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 24",
+  "relation": "co_occurs_with",
+  "object": "article 26",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 24",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 24",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 24",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 24",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 26",
+  "relation": "co_occurs_with",
+  "object": "article 31",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 26",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 26",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 26",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 31",
+  "relation": "co_occurs_with",
+  "object": "article 33(1",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 31",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 31",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 33(1",
+  "relation": "co_occurs_with",
+  "object": "article 34",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 33(1",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 34",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 99",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european data protection",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 100",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "the european data protection",
+  "source": "Article 100",
+  "subj_type": "PRODUCT",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article",
+  "relation": "co_occurs_with",
+  "object": "union",
+  "source": "Article 100",
+  "subj_type": "PRODUCT",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "eur",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 91",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 93",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 92",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 91",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 93",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "eur",
+  "relation": "co_occurs_with",
+  "object": "article 92",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 91",
+  "relation": "co_occurs_with",
+  "object": "article 93",
+  "source": "Article 101",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 91",
+  "relation": "co_occurs_with",
+  "object": "article 92",
+  "source": "Article 101",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 93",
+  "relation": "co_occurs_with",
+  "object": "article 92",
+  "source": "Article 101",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 93(3",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 56",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 93(3",
+  "relation": "co_occurs_with",
+  "object": "article 56",
+  "source": "Article 101",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article shall",
+  "relation": "co_occurs_with",
+  "object": "board",
+  "source": "Article 101",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the court of justice of the european union",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 101",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "artificial intelligence",
+  "source": "Article 102",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 102",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 102",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 102",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 102",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 4(3",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 102",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 102",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 102",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 102",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 102",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 102",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 102",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 17(5",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 103",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 17(5",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 103",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 17(5",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 103",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 17(5",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 103",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 17(5",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 103",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 103",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 103",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 103",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 103",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 103",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 103",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 103",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 103",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 103",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 103",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 22(5",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 104",
+  "subj_type": "LAW",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "article 22(5",
+  "relation": "co_occurs_with",
+  "object": "artificial intelligence",
+  "source": "Article 104",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 22(5",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 104",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 22(5",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 104",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 22(5",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 104",
+  "subj_type": "LAW",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "article 22(5",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 104",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "artificial intelligence",
+  "source": "Article 104",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 104",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 104",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 104",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 104",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 104",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 104",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 105",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 105",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 105",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 105",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 105",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 105",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 105",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 106",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 106",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 106",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 106",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 106",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 106",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 107",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 107",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 107",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 107",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 107",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 107",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "GPE"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 108",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 108",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 43",
+  "source": "Article 108",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 108",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 47",
+  "source": "Article 108",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "article 57",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "artificial intelligence",
+  "relation": "co_occurs_with",
+  "object": "article 58",
+  "source": "Article 108",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 57",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "article 58",
+  "source": "Article 108",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 57",
+  "source": "Article 108",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "article 58",
+  "source": "Article 108",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 57",
+  "source": "Article 108",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "section 2",
+  "relation": "co_occurs_with",
+  "object": "article 58",
+  "source": "Article 108",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 57",
+  "relation": "co_occurs_with",
+  "object": "article 58",
+  "source": "Article 108",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 109",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 109",
+  "subj_type": "GPE",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 109",
+  "subj_type": "GPE",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "regulation",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 109",
+  "subj_type": "GPE",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 109",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 109",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 109",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 109",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 109",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 109",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 110",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 110",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "the council of 13 june 2024",
+  "source": "Article 110",
+  "subj_type": "PERSON",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 110",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "the council of 13 june 2024",
+  "source": "Article 110",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "the council of 13 june 2024",
+  "source": "Article 110",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "article 113(3",
+  "source": "Article 111",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 111",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 111",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 113(3",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 111",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "article 113(3",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 111",
+  "subj_type": "LAW",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 111",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 112",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 112",
+  "subj_type": "PRODUCT",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "article 97",
+  "source": "Article 112",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the european parliament",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "council",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the ai office",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "chapter iii",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LOC"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii",
+  "relation": "co_occurs_with",
+  "object": "section 2",
+  "source": "Article 112",
+  "subj_type": "LOC",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "board",
+  "relation": "co_occurs_with",
+  "object": "commission",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "regulation",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "articles",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "ai office",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "articles",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 112",
+  "subj_type": "PERSON",
+  "obj_type": "PRODUCT"
+ },
+ {
+  "subject": "articles",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 112",
+  "subj_type": "PERSON",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "articles",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 112",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "articles",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "annex",
+  "source": "Article 112",
+  "subj_type": "PRODUCT",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "article 5",
+  "source": "Article 112",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 5",
+  "relation": "co_occurs_with",
+  "object": "article 50",
+  "source": "Article 112",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "commission",
+  "relation": "co_occurs_with",
+  "object": "the european economic and social committee",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "the european economic and social committee",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "council",
+  "relation": "co_occurs_with",
+  "object": "the european economic and social committee",
+  "source": "Article 112",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "chapter iii section 4",
+  "relation": "co_occurs_with",
+  "object": "chapter v",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii section 4",
+  "relation": "co_occurs_with",
+  "object": "chapter vii",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii section 4",
+  "relation": "co_occurs_with",
+  "object": "chapter xii",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii section 4",
+  "relation": "co_occurs_with",
+  "object": "article 78",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii section 4",
+  "relation": "co_occurs_with",
+  "object": "article 101",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter iii section 4",
+  "relation": "co_occurs_with",
+  "object": "article 6(1",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v",
+  "relation": "co_occurs_with",
+  "object": "chapter vii",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v",
+  "relation": "co_occurs_with",
+  "object": "chapter xii",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v",
+  "relation": "co_occurs_with",
+  "object": "article 78",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v",
+  "relation": "co_occurs_with",
+  "object": "article 101",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter v",
+  "relation": "co_occurs_with",
+  "object": "article 6(1",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter vii",
+  "relation": "co_occurs_with",
+  "object": "chapter xii",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter vii",
+  "relation": "co_occurs_with",
+  "object": "article 78",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter vii",
+  "relation": "co_occurs_with",
+  "object": "article 101",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter vii",
+  "relation": "co_occurs_with",
+  "object": "article 6(1",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter xii",
+  "relation": "co_occurs_with",
+  "object": "article 78",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter xii",
+  "relation": "co_occurs_with",
+  "object": "article 101",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "chapter xii",
+  "relation": "co_occurs_with",
+  "object": "article 6(1",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 78",
+  "relation": "co_occurs_with",
+  "object": "article 101",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 78",
+  "relation": "co_occurs_with",
+  "object": "article 6(1",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "article 101",
+  "relation": "co_occurs_with",
+  "object": "article 6(1",
+  "source": "Article 113",
+  "subj_type": "LAW",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "the council the president m. michel",
+  "source": "Article 113",
+  "subj_type": "ORG",
+  "obj_type": "ORG"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 113",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "the european parliament",
+  "relation": "co_occurs_with",
+  "object": "article 6(2",
+  "source": "Article 113",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "the council the president m. michel",
+  "relation": "co_occurs_with",
+  "object": "annex iii",
+  "source": "Article 113",
+  "subj_type": "ORG",
+  "obj_type": "PERSON"
+ },
+ {
+  "subject": "the council the president m. michel",
+  "relation": "co_occurs_with",
+  "object": "article 6(2",
+  "source": "Article 113",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "annex iii",
+  "relation": "co_occurs_with",
+  "object": "article 6(2",
+  "source": "Article 113",
+  "subj_type": "PERSON",
+  "obj_type": "LAW"
+ },
+ {
+  "subject": "union",
+  "relation": "co_occurs_with",
+  "object": "article 3(4",
+  "source": "Article 113",
+  "subj_type": "ORG",
+  "obj_type": "LAW"
+ }
+]

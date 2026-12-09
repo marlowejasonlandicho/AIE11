@@ -1,0 +1,132 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "gold": [
+   "Article 99"
+  ],
+  "question": "What is the maximum administrative fine for engaging in a prohibited AI practice under the EU AI Act?",
+  "reference": "Up to 35 million euros or 7% of total worldwide annual turnover, whichever is higher (Article 99)."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "gold": [
+   "Article 3"
+  ],
+  "question": "Under the EU AI Act, what is an 'emotion recognition system'?",
+  "reference": "An AI system that identifies or infers the emotions or intentions of natural persons on the basis of their biometric data (Article 3 definitions)."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "gold": [
+   "Article 9"
+  ],
+  "question": "What must a provider of a high-risk AI system establish to manage risks across its lifecycle?",
+  "reference": "A risk management system \u2014 a continuous, iterative process run throughout the system's lifecycle (Article 9)."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "gold": [
+   "Article 5"
+  ],
+  "question": "An AI system infers the emotions of employees in a workplace. Is it permitted, and under which provision?",
+  "reference": "Prohibited: Article 5 bans inferring emotions in the workplace and education institutions, except for medical or safety reasons."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "gold": [
+   "Article 16",
+   "Article 9",
+   "Article 10"
+  ],
+  "question": "What obligations must a provider meet before placing a high-risk AI system on the market?",
+  "reference": "Per Article 16: a risk management system (Art 9), data governance (Art 10), technical documentation (Art 11), transparency (Art 13), human oversight (Art 14), conformity assessment, CE marking and registration."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "gold": [
+   "Article 5"
+  ],
+  "question": "A public authority wants to score citizens' trustworthiness from their social behaviour and deny them services. Is this allowed?",
+  "reference": "Prohibited: Article 5 bans social scoring that leads to unjustified or detrimental treatment."
+ },
+ {
+  "id": "q7",
+  "type": "multi",
+  "gold": [
+   "Article 14",
+   "Article 26"
+  ],
+  "question": "Who must ensure human oversight of a high-risk AI system \u2014 the provider, the deployer, or both \u2014 and where is each obligation set?",
+  "reference": "Both: the provider must design the system to enable oversight (Article 14); the deployer must assign competent persons to actually exercise it (Article 26)."
+ },
+ {
+  "id": "q8",
+  "type": "multi",
+  "gold": [
+   "Article 50"
+  ],
+  "question": "What transparency obligation applies to an AI chatbot interacting with people, and how does it differ from the obligations on a high-risk system?",
+  "reference": "Article 50 requires informing people they are interacting with an AI system (and labelling synthetic content) \u2014 a lighter, limited-risk transparency duty distinct from the high-risk requirements such as Article 13."
+ },
+ {
+  "id": "q9",
+  "type": "multi",
+  "gold": [
+   "Article 5"
+  ],
+  "question": "Is using real-time remote biometric identification in publicly accessible spaces for law enforcement banned outright?",
+  "reference": "Generally prohibited under Article 5, with narrow exceptions where strictly necessary for specific objectives (e.g. targeted search for victims, preventing an imminent threat)."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "gold": [
+   "Article 10"
+  ],
+  "question": "What data governance practices must apply to the training data of a high-risk AI system?",
+  "reference": "Article 10: training, validation and testing datasets must be relevant, representative, as free of errors as possible and complete, with examination for biases."
+ },
+ {
+  "id": "q11",
+  "type": "multi",
+  "gold": [
+   "Annex III",
+   "Article 6"
+  ],
+  "question": "An AI system evaluates students' learning outcomes and assigns grades. What risk tier is it, and what governs that classification?",
+  "reference": "High-risk: Annex III lists education and vocational-training systems that evaluate learning outcomes as high-risk, classified under the Article 6 rules."
+ },
+ {
+  "id": "q12",
+  "type": "single",
+  "gold": [
+   "Article 26"
+  ],
+  "question": "What must a deployer of a high-risk AI system do regarding its use and monitoring?",
+  "reference": "Article 26: use it in line with the provider's instructions, assign human oversight, monitor operation, keep logs, and inform the provider/authorities of risks."
+ },
+ {
+  "id": "q13",
+  "type": "multi",
+  "gold": [
+   "Article 5"
+  ],
+  "question": "Does the EU AI Act prohibit biometric categorisation that infers people's political opinions or sexual orientation?",
+  "reference": "Yes: Article 5 prohibits biometric categorisation systems that deduce or infer sensitive attributes such as political opinions, religious beliefs or sexual orientation."
+ },
+ {
+  "id": "q14",
+  "type": "single",
+  "gold": [
+   "Article 12"
+  ],
+  "question": "What record-keeping is required for a high-risk AI system, and which article sets it?",
+  "reference": "Article 12: automatic recording of events (logs) over the lifetime of the system."
+ }
+]

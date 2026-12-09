@@ -1,0 +1,246 @@
+{
+ "overall": {
+  "n": 14,
+  "any_hit": 0.14285714285714285,
+  "coverage": 0.10714285714285714,
+  "correct": 0.0
+ },
+ "multi": {
+  "n": 8,
+  "any_hit": 0.25,
+  "coverage": 0.1875,
+  "correct": 0.0
+ },
+ "single": {
+  "n": 6,
+  "any_hit": 0.0,
+  "coverage": 0.0,
+  "correct": 0.0
+ },
+ "rows": [
+  {
+   "id": "q1",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not provide an answer to the question regarding the maximum administrative fine for engaging in a prohibited AI practice under the EU AI Act.",
+   "sources": [
+    "Article 58",
+    "Article 6",
+    "Article 27",
+    "Article 100",
+    "Article 26",
+    "Article 57"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain the answer to the question regarding what an 'emotion recognition system' is under the EU AI Act.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 58",
+    "Article 96",
+    "Article 104"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not provide information about what a provider of a high-risk AI system must establish to manage risks across its lifecycle. Thus, I cannot provide an answer based on the context.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 96",
+    "Article 104",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context provided does not contain sufficient information to determine whether an AI system that infers the emotions of employees in a workplace is permitted. Therefore, I cannot answer the question based on the available context.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 96",
+    "Article 104",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "A provider must ensure that AI systems intended to be high-risk are designed and developed in accordance with the requirements set out in Section 2 of Chapter III, which includes undergoing a third-party conformity assessment. Specifically, the AI system must satisfy both of the following conditions: it must be intended to be used as a safety component of a product or be a product itself, and the corresponding product must be covered by Union harmonisation legislation. This is outlined in Article 6 of the regulation.",
+   "sources": [
+    "Article 104",
+    "Article 6",
+    "Article 41",
+    "Article 81",
+    "Article 50",
+    "Article 102"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context provided does not contain sufficient information to determine whether a public authority can score citizens' trustworthiness based on their social behavior and deny them services. Therefore, I cannot answer the question based solely on the context provided.",
+   "sources": [
+    "Article 49",
+    "Article 58",
+    "Article 66",
+    "Article 16",
+    "Article 100",
+    "Article 13"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not provide an explicit answer regarding who must ensure human oversight of a high-risk AI system. Therefore, I cannot specify whether the obligation lies with the provider, the deployer, or both, nor can I cite a specific article or annex for this information.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 96",
+    "Article 104",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not provide specific information regarding the transparency obligations that apply to an AI chatbot or how these obligations differ from those applicable to a high-risk system. Therefore, I cannot provide an answer based on the provided context.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 96",
+    "Article 104",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain an answer to whether using real-time remote biometric identification in publicly accessible spaces for law enforcement is banned outright.",
+   "sources": [
+    "Article 49",
+    "Article 58",
+    "Article 66",
+    "Article 17",
+    "Article 41",
+    "Article 100"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain the specific data governance practices that must apply to the training data of a high-risk AI system. Therefore, I cannot provide an answer based on the available information.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 58",
+    "Article 96",
+    "Article 104"
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "multi",
+   "any_hit": true,
+   "coverage": 0.5,
+   "correct": false,
+   "answer": "The context provided does not contain specific information regarding the risk tier classification for an AI system that evaluates students' learning outcomes and assigns grades. Therefore, I cannot answer the question regarding its risk tier or what governs that classification.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 96",
+    "Article 104",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain specific information regarding the responsibilities of a deployer of a high-risk AI system concerning its use and monitoring.",
+   "sources": [
+    "Article 53",
+    "Article 64",
+    "Article 66",
+    "Article 96",
+    "Article 104",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q13",
+   "type": "multi",
+   "any_hit": true,
+   "coverage": 1.0,
+   "correct": false,
+   "answer": "The context does not provide information regarding the prohibition of biometric categorisation that infers people's political opinions or sexual orientation. Therefore, I cannot answer the question based on the provided context.",
+   "sources": [
+    "Article 58",
+    "Article 5",
+    "Article 6",
+    "Article 27",
+    "Article 100",
+    "Article 26"
+   ]
+  },
+  {
+   "id": "q14",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not provide specific information regarding record-keeping requirements for high-risk AI systems. Therefore, I cannot answer the question based on the given context.",
+   "sources": [
+    "Article 69",
+    "Article 5",
+    "Article 26",
+    "Article 6",
+    "Article 37",
+    "Article 41"
+   ]
+  }
+ ]
+}

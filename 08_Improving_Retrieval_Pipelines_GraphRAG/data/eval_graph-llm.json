@@ -1,0 +1,246 @@
+{
+ "overall": {
+  "n": 14,
+  "any_hit": 0.42857142857142855,
+  "coverage": 0.39285714285714285,
+  "correct": 0.2857142857142857
+ },
+ "multi": {
+  "n": 8,
+  "any_hit": 0.5,
+  "coverage": 0.4375,
+  "correct": 0.5
+ },
+ "single": {
+  "n": 6,
+  "any_hit": 0.3333333333333333,
+  "coverage": 0.3333333333333333,
+  "correct": 0.0
+ },
+ "rows": [
+  {
+   "id": "q1",
+   "type": "single",
+   "any_hit": true,
+   "coverage": 1.0,
+   "correct": false,
+   "answer": "The maximum administrative fine for engaging in a prohibited AI practice under the EU AI Act is not explicitly mentioned in the provided context. However, Article 101 states that the Commission may impose fines on providers of general-purpose AI models not exceeding 3% of their annual total worldwide turnover in the preceding financial year or EUR 15,000,000, whichever is higher. This indicates that for general-purpose AI models, the fine could be substantial, but specifics regarding prohibited practices outside this context are not detailed in the excerpts provided.",
+   "sources": [
+    "Article 99",
+    "Article 58",
+    "Article 101",
+    "Article 100",
+    "Article 1",
+    "Article 41"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "any_hit": true,
+   "coverage": 1.0,
+   "correct": false,
+   "answer": "The context provided does not contain a specific definition or information regarding what constitutes an 'emotion recognition system' under the EU AI Act. Therefore, I cannot provide an answer based on the available context.",
+   "sources": [
+    "Article 50",
+    "Article 1",
+    "Article 3",
+    "Article 65",
+    "Article 4",
+    "Article 8"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "A provider of a high-risk AI system must implement measures into the high-risk AI system to manage risks across its lifecycle, as stated in the context. This is supported by the fact that the provider is responsible for investigating the causes of risk and maintaining technical documentation. Specifically, this obligation can be inferred from the activities described in the context, particularly the requirement for the provider to develop the AI system responsibly.",
+   "sources": [
+    "Article 21",
+    "Article 11",
+    "Article 14",
+    "Article 20",
+    "Article 23",
+    "Article 24"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "any_hit": true,
+   "coverage": 1.0,
+   "correct": true,
+   "answer": "An AI system that infers the emotions of employees in a workplace is prohibited. This is based on the context provided, which states that AI systems are prohibited from inferring emotions in the workplace and education. This prohibition is not explicitly tied to a specific article in the provided context but aligns with the general regulation of prohibited AI practices.",
+   "sources": [
+    "Article 4",
+    "Article 50",
+    "Article 75",
+    "Article 5",
+    "Article 3",
+    "Article 6"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "Before placing a high-risk AI system on the market, a provider must meet the following obligations according to the referenced articles:\n\n1. Ensure that the relevant conformity assessment procedure has been carried out (Article 23(1)(a)).\n2. Draw up the technical documentation in accordance with Article 11 and Annex IV (Article 23(1)(b)).\n3. Ensure that the system bears the required CE marking and is accompanied by the EU declaration of conformity and instructions for use (Article 23(1)(c)).\n4. Appoint an authorised representative (Article 23(1)(d)).\n\nThese obligations ensure that the high-risk AI system complies with the regulatory requirements before it can be placed on the market.",
+   "sources": [
+    "Article 21",
+    "Article 11",
+    "Article 14",
+    "Article 20",
+    "Article 23",
+    "Article 24"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain information addressing the legality of a public authority scoring citizens' trustworthiness based on their social behavior or the implications of such actions in relation to the EU AI Act or any related regulations. Therefore, I cannot provide a definitive answer based on the provided context.",
+   "sources": [
+    "Article 73",
+    "Article 79",
+    "Article 46",
+    "Article 77",
+    "Article 59",
+    "Article 74"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "multi",
+   "any_hit": true,
+   "coverage": 0.5,
+   "correct": false,
+   "answer": "The deployer must ensure human oversight of a high-risk AI system. This obligation is outlined in Article 14, which states that high-risk AI systems shall be designed and developed in a way that allows for effective oversight by natural persons.\n\nThe provider does not have a specific obligation to ensure human oversight mentioned in the provided context. Therefore, the obligation for human oversight is specifically on the deployer.",
+   "sources": [
+    "Article 21",
+    "Article 11",
+    "Article 14",
+    "Article 20",
+    "Article 23",
+    "Article 24"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain specific information regarding transparency obligations that apply to AI chatbots interacting with people, nor does it detail how these obligations differ from those of a high-risk AI system. Therefore, I cannot provide an answer based on the provided context.",
+   "sources": [
+    "Article 21",
+    "Article 6",
+    "Article 7",
+    "Article 75",
+    "Article 27",
+    "Article 54"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "multi",
+   "any_hit": true,
+   "coverage": 1.0,
+   "correct": true,
+   "answer": "Yes, using real-time remote biometric identification systems in publicly accessible spaces for law enforcement is prohibited. This is indicated in the context provided, which states the prohibition directly.",
+   "sources": [
+    "Article 78",
+    "Article 5",
+    "Article 14",
+    "Article 11",
+    "Article 53",
+    "Article 83"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The context does not contain any information regarding specific data governance practices that must apply to the training data of a high-risk AI system. Therefore, I cannot provide an answer based on the given context.",
+   "sources": [
+    "Article 21",
+    "Article 11",
+    "Article 14",
+    "Article 20",
+    "Article 23",
+    "Article 24"
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "multi",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": true,
+   "answer": "The AI system that evaluates students' learning outcomes and assigns grades would be classified as \"high-risk\" because it poses potential risks to health and safety or adverse impacts on fundamental rights, particularly in the area of education. This classification is governed by criteria outlined in Annex III, which details use-cases for high-risk AI systems. Specifically, high-risk AI systems are presumed to comply with the relevant requirements as indicated in Article 10, and they are classified as high-risk as per the references made to Annex III in the context provided.",
+   "sources": [
+    "Article 7",
+    "Article 8",
+    "Article 9",
+    "Article 10",
+    "Article 12",
+    "Article 13"
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "A deployer of a high-risk AI system must ensure human oversight, perform an assessment of the impact on fundamental rights, notify the market surveillance authority, register the use of the high-risk AI system, and enter data as specified in section c of annex viii. This is detailed in the context about the responsibilities of the deployer.",
+   "sources": [
+    "Article 21",
+    "Article 11",
+    "Article 14",
+    "Article 20",
+    "Article 23",
+    "Article 24"
+   ]
+  },
+  {
+   "id": "q13",
+   "type": "multi",
+   "any_hit": true,
+   "coverage": 1.0,
+   "correct": true,
+   "answer": "Yes, the EU AI Act prohibits biometric categorization systems that categorize natural persons based on biometric data. This falls under the prohibition described in the context. Specifically, it is noted that biometric categorization systems are prohibited from categorizing natural persons. Therefore, it can be inferred that inferring political opinions or sexual orientation through such categorization is also prohibited. This is based on the general prohibition established against categorizing individuals based on biometric data.",
+   "sources": [
+    "Article 10",
+    "Article 27",
+    "Article 5",
+    "Article 65",
+    "Article 16",
+    "Article 17"
+   ]
+  },
+  {
+   "id": "q14",
+   "type": "single",
+   "any_hit": false,
+   "coverage": 0.0,
+   "correct": false,
+   "answer": "The record-keeping required for a high-risk AI system includes the maintenance of technical documentation, which must be kept up-to-date. This requirement is set out in Article 11, which states that the technical documentation shall be drawn up before the high-risk AI system is placed on the market or put into service and must demonstrate compliance with the relevant requirements.",
+   "sources": [
+    "Article 21",
+    "Article 11",
+    "Article 14",
+    "Article 20",
+    "Article 23",
+    "Article 24"
+   ]
+  }
+ ]
+}

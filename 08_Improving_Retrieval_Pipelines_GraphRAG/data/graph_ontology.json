@@ -1,0 +1,6818 @@
+[
+ {
+  "subject": "Article 1",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 1",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 1",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 1",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 1",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 1",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 1",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Article 112",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Article 57",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Article 10",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Article 59",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 2",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 2",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "emotion recognition",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "biometric categorisation",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "real-time remote biometric identification",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "remote biometric identification",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REQUIRES",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REQUIRES",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 3",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "emotion recognition",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 3",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "biometric categorisation",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 3",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "real-time remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 3",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 3",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REFERENCES",
+  "object": "Article 2",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REFERENCES",
+  "object": "Article 10",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REFERENCES",
+  "object": "Article 4",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 3",
+  "relation": "REFERENCES",
+  "object": "Article 57",
+  "source": "Article 3",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 4",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 4",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 4",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 4",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 4",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 4",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "biometric categorisation",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "real-time remote biometric identification",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "remote biometric identification",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "subliminal techniques",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "facial recognition",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "REQUIRES",
+  "object": "fundamental rights impact assessment",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "biometric categorisation",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "biometric categorisation",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "real-time remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "real-time remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "subliminal techniques",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "subliminal techniques",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "facial recognition",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "facial recognition",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 5",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "REFERENCES",
+  "object": "Annex II",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "REFERENCES",
+  "object": "Article 27",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 5",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 5",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 6",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 6",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REFERENCES",
+  "object": "Article 96",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 6",
+  "relation": "REFERENCES",
+  "object": "Article 7",
+  "source": "Article 6",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 7",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 7",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 7",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 7",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 7",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 7",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 7",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 7",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 8",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 8",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 8",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 8",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 8",
+  "relation": "REQUIRES",
+  "object": "risk management system",
+  "source": "Article 8",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "risk management system",
+  "source": "Article 8",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 8",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 8",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 8",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 8",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "REQUIRES",
+  "object": "risk management system",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "REQUIRES",
+  "object": "post-market monitoring",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "risk management system",
+  "source": "Article 9",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 9",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "risk management system",
+  "source": "Article 9",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 9",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "REFERENCES",
+  "object": "Article 72",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "REFERENCES",
+  "object": "Article 13",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 9",
+  "relation": "REFERENCES",
+  "object": "Article 60",
+  "source": "Article 9",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 10",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 10",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 10",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 10",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 10",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 10",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 10",
+  "relation": "REQUIRES",
+  "object": "data governance",
+  "source": "Article 10",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "data governance",
+  "source": "Article 10",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 11",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 11",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 11",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 11",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 11",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 11",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 11",
+  "relation": "REFERENCES",
+  "object": "Annex IV",
+  "source": "Article 11",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 11",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 11",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 11",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 11",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "REQUIRES",
+  "object": "post-market monitoring",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "REFERENCES",
+  "object": "Article 72",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "REFERENCES",
+  "object": "Article 26",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 12",
+  "relation": "REFERENCES",
+  "object": "Article 14",
+  "source": "Article 12",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REQUIRES",
+  "object": "human oversight",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 13",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REFERENCES",
+  "object": "Article 15",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REFERENCES",
+  "object": "Article 14",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 13",
+  "relation": "REFERENCES",
+  "object": "Article 12",
+  "source": "Article 13",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 14",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 14",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 14",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 14",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 14",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 14",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 14",
+  "relation": "REQUIRES",
+  "object": "human oversight",
+  "source": "Article 14",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 14",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 14",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 14",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 14",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 15",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 15",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 15",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 15",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 15",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 15",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REQUIRES",
+  "object": "ce marking",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REQUIRES",
+  "object": "quality management system",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 16",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 16",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 16",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 16",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 17",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 18",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 19",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 48",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 16",
+  "relation": "REFERENCES",
+  "object": "Article 20",
+  "source": "Article 16",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REQUIRES",
+  "object": "risk management system",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REQUIRES",
+  "object": "record-keeping",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REQUIRES",
+  "object": "quality management system",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REQUIRES",
+  "object": "post-market monitoring",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "risk management system",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "record-keeping",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "risk management system",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "record-keeping",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 17",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REFERENCES",
+  "object": "Article 72",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REFERENCES",
+  "object": "Article 73",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 17",
+  "relation": "REFERENCES",
+  "object": "Article 40",
+  "source": "Article 17",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "REQUIRES",
+  "object": "quality management system",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 18",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 18",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 18",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 18",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "REFERENCES",
+  "object": "Article 17",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 18",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 18",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 19",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 19",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 19",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 19",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 19",
+  "relation": "REFERENCES",
+  "object": "Article 12",
+  "source": "Article 19",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 20",
+  "relation": "REFERENCES",
+  "object": "Article 44",
+  "source": "Article 20",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 21",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 21",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 21",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 21",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 21",
+  "relation": "REFERENCES",
+  "object": "Article 12",
+  "source": "Article 21",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 21",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 21",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 22",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REFERENCES",
+  "object": "Article 74",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REFERENCES",
+  "object": "Article 12",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 22",
+  "relation": "REFERENCES",
+  "object": "Annex VIII",
+  "source": "Article 22",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REQUIRES",
+  "object": "ce marking",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 23",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REFERENCES",
+  "object": "Annex IV",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REFERENCES",
+  "object": "Article 22",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 23",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 23",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "REQUIRES",
+  "object": "ce marking",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 24",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 24",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 24",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 24",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "REFERENCES",
+  "object": "Article 16",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "REFERENCES",
+  "object": "Article 23",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 24",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 24",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 25",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 25",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 25",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 25",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "REFERENCES",
+  "object": "Article 16",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 25",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 25",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "remote biometric identification",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REQUIRES",
+  "object": "human oversight",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 26",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 26",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 72",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 73",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 71",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 13",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 35",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 27",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 10",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Article 50",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 26",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 26",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REQUIRES",
+  "object": "human oversight",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REQUIRES",
+  "object": "fundamental rights impact assessment",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 27",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "fundamental rights impact assessment",
+  "source": "Article 27",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "human oversight",
+  "source": "Article 27",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "fundamental rights impact assessment",
+  "source": "Article 27",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REFERENCES",
+  "object": "Article 13",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REFERENCES",
+  "object": "Article 46",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 27",
+  "relation": "REFERENCES",
+  "object": "Article 35",
+  "source": "Article 27",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 28",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 28",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 28",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 28",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 29",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 29",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 29",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 29",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 29",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 29",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 29",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 30",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 30",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 30",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 30",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 30",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 30",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 30",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 30",
+  "relation": "REFERENCES",
+  "object": "Article 29",
+  "source": "Article 30",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 31",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 31",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 31",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 31",
+  "relation": "REFERENCES",
+  "object": "Article 38",
+  "source": "Article 31",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 32",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 32",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 32",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 32",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 33",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 33",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 33",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 33",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 33",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 33",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 33",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 33",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 33",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 33",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 34",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 34",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 34",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 34",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 34",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 34",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 34",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 34",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 34",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 34",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 34",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 34",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 34",
+  "relation": "REFERENCES",
+  "object": "Article 28",
+  "source": "Article 34",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 35",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 35",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 36",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 36",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 36",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 36",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 36",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 36",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 36",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 36",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 36",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 36",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 36",
+  "relation": "REFERENCES",
+  "object": "Article 30",
+  "source": "Article 36",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 36",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 36",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 37",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 37",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 37",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 37",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 37",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 37",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 37",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 37",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 38",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 38",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 38",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 38",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 39",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 39",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 39",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 39",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 39",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 39",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 40",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 40",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 40",
+  "relation": "REFERENCES",
+  "object": "Article 10",
+  "source": "Article 40",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 40",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 40",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 40",
+  "relation": "REFERENCES",
+  "object": "Article 24",
+  "source": "Article 40",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 41",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 41",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 41",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 41",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 41",
+  "relation": "REFERENCES",
+  "object": "Article 10",
+  "source": "Article 41",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 41",
+  "relation": "REFERENCES",
+  "object": "Article 67",
+  "source": "Article 41",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 41",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 41",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 41",
+  "relation": "REFERENCES",
+  "object": "Article 22",
+  "source": "Article 41",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 42",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 42",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 42",
+  "relation": "REFERENCES",
+  "object": "Article 10",
+  "source": "Article 42",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 42",
+  "relation": "REFERENCES",
+  "object": "Article 15",
+  "source": "Article 42",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REQUIRES",
+  "object": "quality management system",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 43",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Article 40",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Article 41",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Annex VI",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Annex VII",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Article 74",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Annex IV",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 43",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 43",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 44",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 44",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 44",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 44",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 44",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 44",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 44",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 44",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 44",
+  "relation": "REFERENCES",
+  "object": "Annex VII",
+  "source": "Article 44",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 44",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 44",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 44",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 44",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 45",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 45",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 45",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 45",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 45",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 45",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 45",
+  "relation": "REQUIRES",
+  "object": "quality management system",
+  "source": "Article 45",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 45",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 45",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 45",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 45",
+  "relation": "REFERENCES",
+  "object": "Annex VII",
+  "source": "Article 45",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 45",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 45",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 46",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 46",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 46",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 46",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 46",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 46",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 46",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 46",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 46",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 46",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 46",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 47",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 47",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 47",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 47",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 47",
+  "relation": "REFERENCES",
+  "object": "Annex V",
+  "source": "Article 47",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 47",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 47",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "REQUIRES",
+  "object": "ce marking",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 48",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 48",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 48",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 48",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 48",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "notified body",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 48",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "REFERENCES",
+  "object": "Article 30",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 48",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 48",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 49",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 49",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 49",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 49",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 49",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 49",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REFERENCES",
+  "object": "Article 71",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REFERENCES",
+  "object": "Annex VIII",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REFERENCES",
+  "object": "Annex IX",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 49",
+  "relation": "REFERENCES",
+  "object": "Article 74",
+  "source": "Article 49",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "emotion recognition",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "biometric categorisation",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 50",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 50",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "REFERENCES",
+  "object": "Article 56",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 50",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 50",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 51",
+  "relation": "REFERENCES",
+  "object": "Annex XIII",
+  "source": "Article 51",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 51",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 51",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 52",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 52",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 52",
+  "relation": "REFERENCES",
+  "object": "Article 51",
+  "source": "Article 52",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 52",
+  "relation": "REFERENCES",
+  "object": "Article 90",
+  "source": "Article 52",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 52",
+  "relation": "REFERENCES",
+  "object": "Annex XIII",
+  "source": "Article 52",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 52",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 52",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 53",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REFERENCES",
+  "object": "Annex XI",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REFERENCES",
+  "object": "Annex XII",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REFERENCES",
+  "object": "Article 4",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REFERENCES",
+  "object": "Article 56",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 53",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 53",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 54",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 54",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 54",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 54",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 54",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 54",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 54",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 54",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 54",
+  "relation": "REFERENCES",
+  "object": "Annex XI",
+  "source": "Article 54",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 54",
+  "relation": "REFERENCES",
+  "object": "Article 53",
+  "source": "Article 54",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 54",
+  "relation": "REFERENCES",
+  "object": "Article 55",
+  "source": "Article 54",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 55",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 55",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 55",
+  "relation": "REFERENCES",
+  "object": "Article 56",
+  "source": "Article 55",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 55",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 55",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 56",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 56",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 56",
+  "relation": "REFERENCES",
+  "object": "Article 53",
+  "source": "Article 56",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 56",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 56",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 57",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 57",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 57",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 57",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 57",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 57",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 57",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 57",
+  "relation": "REFERENCES",
+  "object": "Article 62",
+  "source": "Article 57",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 58",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 58",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 58",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 58",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 58",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 58",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 58",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 58",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 58",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 58",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 58",
+  "relation": "REFERENCES",
+  "object": "Article 95",
+  "source": "Article 58",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 59",
+  "relation": "ASSIGNS_TIER",
+  "object": "high risk",
+  "source": "Article 59",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 59",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 59",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 59",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 59",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 59",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 59",
+  "relation": "REFERENCES",
+  "object": "Article 35",
+  "source": "Article 59",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 59",
+  "relation": "REFERENCES",
+  "object": "Article 39",
+  "source": "Article 59",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 59",
+  "relation": "REFERENCES",
+  "object": "Annex IV",
+  "source": "Article 59",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 71",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Annex IX",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 13",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 61",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 75",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 60",
+  "relation": "REFERENCES",
+  "object": "Article 73",
+  "source": "Article 60",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 61",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 61",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 61",
+  "relation": "REFERENCES",
+  "object": "Article 60",
+  "source": "Article 61",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 62",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 62",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 62",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 62",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 62",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 62",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 62",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 62",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 62",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 62",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 62",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 62",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 62",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 63",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 63",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 63",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 63",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 63",
+  "relation": "REQUIRES",
+  "object": "quality management system",
+  "source": "Article 63",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "quality management system",
+  "source": "Article 63",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 63",
+  "relation": "REFERENCES",
+  "object": "Article 17",
+  "source": "Article 63",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 65",
+  "relation": "REFERENCES",
+  "object": "Article 66",
+  "source": "Article 65",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 65",
+  "relation": "REFERENCES",
+  "object": "Article 30",
+  "source": "Article 65",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 65",
+  "relation": "REFERENCES",
+  "object": "Article 67",
+  "source": "Article 65",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "conformity assessment",
+  "source": "Article 66",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 74",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 46",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 112",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 73",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 71",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 7",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 66",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 66",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 68",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 68",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 68",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 68",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 68",
+  "relation": "REFERENCES",
+  "object": "Article 90",
+  "source": "Article 68",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 68",
+  "relation": "REFERENCES",
+  "object": "Article 74",
+  "source": "Article 68",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 68",
+  "relation": "REFERENCES",
+  "object": "Article 81",
+  "source": "Article 68",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 69",
+  "relation": "REFERENCES",
+  "object": "Article 68",
+  "source": "Article 69",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 69",
+  "relation": "REFERENCES",
+  "object": "Article 84",
+  "source": "Article 69",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 70",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 70",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 70",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 70",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "REQUIRES",
+  "object": "post-market monitoring",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 71",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 71",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 71",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "REFERENCES",
+  "object": "Article 49",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "REFERENCES",
+  "object": "Annex VIII",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 71",
+  "relation": "REFERENCES",
+  "object": "Article 60",
+  "source": "Article 71",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "REQUIRES",
+  "object": "post-market monitoring",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 72",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 72",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 72",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "post-market monitoring",
+  "source": "Article 72",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "REFERENCES",
+  "object": "Annex IV",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 72",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 72",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "REFERENCES",
+  "object": "Article 3",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "REFERENCES",
+  "object": "Article 77",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "REFERENCES",
+  "object": "Article 19",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 73",
+  "relation": "REFERENCES",
+  "object": "Article 20",
+  "source": "Article 73",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Article 2",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Article 34",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Article 14",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Article 9",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 74",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 74",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 75",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 75",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 75",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 75",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 75",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 75",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 75",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 75",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 76",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 76",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 76",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 76",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 76",
+  "relation": "REFERENCES",
+  "object": "Article 58",
+  "source": "Article 76",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 76",
+  "relation": "REFERENCES",
+  "object": "Article 60",
+  "source": "Article 76",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 77",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 77",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 77",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 77",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 77",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 77",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 78",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 78",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "REFERENCES",
+  "object": "Annex IV",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 78",
+  "relation": "REFERENCES",
+  "object": "Article 74",
+  "source": "Article 78",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "BINDS_ACTOR",
+  "object": "notified body",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "REFERENCES",
+  "object": "Article 3",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "REFERENCES",
+  "object": "Article 77",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "REFERENCES",
+  "object": "Article 18",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 79",
+  "relation": "REFERENCES",
+  "object": "Article 50",
+  "source": "Article 79",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "REFERENCES",
+  "object": "Article 99",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 80",
+  "relation": "REFERENCES",
+  "object": "Article 71",
+  "source": "Article 80",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 81",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 81",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 81",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 81",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 81",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 81",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 81",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 81",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 82",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 82",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 82",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 82",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 82",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 82",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 82",
+  "relation": "REFERENCES",
+  "object": "Article 79",
+  "source": "Article 82",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 82",
+  "relation": "REFERENCES",
+  "object": "Article 77",
+  "source": "Article 82",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "REQUIRES",
+  "object": "technical documentation",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "REQUIRES",
+  "object": "ce marking",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "REQUIRES",
+  "object": "registration",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 83",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 83",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 83",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "technical documentation",
+  "source": "Article 83",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "ce marking",
+  "source": "Article 83",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "registration",
+  "source": "Article 83",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "REFERENCES",
+  "object": "Article 48",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 83",
+  "relation": "REFERENCES",
+  "object": "Article 71",
+  "source": "Article 83",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 84",
+  "relation": "REFERENCES",
+  "object": "Article 21",
+  "source": "Article 84",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 86",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 86",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 86",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 86",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 86",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 86",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 87",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 87",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 88",
+  "relation": "REFERENCES",
+  "object": "Article 94",
+  "source": "Article 88",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 88",
+  "relation": "REFERENCES",
+  "object": "Article 75",
+  "source": "Article 88",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 89",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 89",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 90",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 90",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 90",
+  "relation": "REFERENCES",
+  "object": "Article 51",
+  "source": "Article 90",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 91",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 91",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 91",
+  "relation": "REFERENCES",
+  "object": "Article 68",
+  "source": "Article 91",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 91",
+  "relation": "REFERENCES",
+  "object": "Article 101",
+  "source": "Article 91",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 92",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 92",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 92",
+  "relation": "REFERENCES",
+  "object": "Article 91",
+  "source": "Article 92",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 92",
+  "relation": "REFERENCES",
+  "object": "Article 90",
+  "source": "Article 92",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 92",
+  "relation": "REFERENCES",
+  "object": "Article 68",
+  "source": "Article 92",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 92",
+  "relation": "REFERENCES",
+  "object": "Article 101",
+  "source": "Article 92",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 92",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 92",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 93",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 93",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 93",
+  "relation": "REFERENCES",
+  "object": "Article 92",
+  "source": "Article 93",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 94",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 94",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 94",
+  "relation": "REFERENCES",
+  "object": "Article 18",
+  "source": "Article 94",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 95",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 95",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 95",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 95",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 95",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 95",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "REFERENCES",
+  "object": "Article 25",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "REFERENCES",
+  "object": "Article 50",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 96",
+  "relation": "REFERENCES",
+  "object": "Article 3",
+  "source": "Article 96",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 7",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 51",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 52",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 97",
+  "relation": "REFERENCES",
+  "object": "Article 53",
+  "source": "Article 97",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 98",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 98",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "BINDS_ACTOR",
+  "object": "importer",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "BINDS_ACTOR",
+  "object": "distributor",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "BINDS_ACTOR",
+  "object": "authorised representative",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "provider",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "deployer",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "importer",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "distributor",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "authorised representative",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "operator",
+  "relation": "SUBJECT_TO",
+  "object": "transparency",
+  "source": "Article 99",
+  "subj_type": "Actor",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 96",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 16",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 22",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 23",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 24",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 26",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 31",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 33",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 34",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 99",
+  "relation": "REFERENCES",
+  "object": "Article 50",
+  "source": "Article 99",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 100",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 100",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 101",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 101",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 101",
+  "relation": "REFERENCES",
+  "object": "Article 91",
+  "source": "Article 101",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 101",
+  "relation": "REFERENCES",
+  "object": "Article 93",
+  "source": "Article 101",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 101",
+  "relation": "REFERENCES",
+  "object": "Article 92",
+  "source": "Article 101",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 101",
+  "relation": "REFERENCES",
+  "object": "Article 56",
+  "source": "Article 101",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 101",
+  "relation": "REFERENCES",
+  "object": "Article 98",
+  "source": "Article 101",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 102",
+  "relation": "REFERENCES",
+  "object": "Article 4",
+  "source": "Article 102",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 103",
+  "relation": "REFERENCES",
+  "object": "Article 17",
+  "source": "Article 103",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 104",
+  "relation": "REFERENCES",
+  "object": "Article 22",
+  "source": "Article 104",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 105",
+  "relation": "REFERENCES",
+  "object": "Article 8",
+  "source": "Article 105",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 106",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 106",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 107",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 107",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 108",
+  "relation": "REFERENCES",
+  "object": "Article 17",
+  "source": "Article 108",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 108",
+  "relation": "REFERENCES",
+  "object": "Article 19",
+  "source": "Article 108",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 108",
+  "relation": "REFERENCES",
+  "object": "Article 43",
+  "source": "Article 108",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 108",
+  "relation": "REFERENCES",
+  "object": "Article 47",
+  "source": "Article 108",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 108",
+  "relation": "REFERENCES",
+  "object": "Article 57",
+  "source": "Article 108",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 108",
+  "relation": "REFERENCES",
+  "object": "Article 58",
+  "source": "Article 108",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 109",
+  "relation": "REFERENCES",
+  "object": "Article 11",
+  "source": "Article 109",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 110",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 110",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "BINDS_ACTOR",
+  "object": "provider",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "BINDS_ACTOR",
+  "object": "deployer",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "BINDS_ACTOR",
+  "object": "operator",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "Actor"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "REFERENCES",
+  "object": "Article 113",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 111",
+  "relation": "REFERENCES",
+  "object": "Annex X",
+  "source": "Article 111",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REQUIRES",
+  "object": "conformity assessment",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REQUIRES",
+  "object": "transparency",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Obligation"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REFERENCES",
+  "object": "Annex III",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REFERENCES",
+  "object": "Article 5",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REFERENCES",
+  "object": "Article 97",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REFERENCES",
+  "object": "Article 50",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REFERENCES",
+  "object": "Article 99",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 112",
+  "relation": "REFERENCES",
+  "object": "Annex I",
+  "source": "Article 112",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "ASSIGNS_TIER",
+  "object": "high-risk",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "ASSIGNS_TIER",
+  "object": "prohibited",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "emotion recognition",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "biometric categorisation",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "ADDRESSES_PRACTICE",
+  "object": "remote biometric identification",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Practice"
+ },
+ {
+  "subject": "emotion recognition",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 113",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "emotion recognition",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 113",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "biometric categorisation",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 113",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "biometric categorisation",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 113",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "high-risk",
+  "source": "Article 113",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "remote biometric identification",
+  "relation": "CLASSIFIED_AS",
+  "object": "prohibited",
+  "source": "Article 113",
+  "subj_type": "Practice",
+  "obj_type": "RiskTier"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "REFERENCES",
+  "object": "Article 78",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "REFERENCES",
+  "object": "Article 101",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "REFERENCES",
+  "object": "Article 6",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ },
+ {
+  "subject": "Article 113",
+  "relation": "REFERENCES",
+  "object": "Article 3",
+  "source": "Article 113",
+  "subj_type": "Article",
+  "obj_type": "Reference"
+ }
+]
