@@ -14,7 +14,12 @@ coach that was scored). Wrap your retriever as a tool; let the model call it.
 
 from __future__ import annotations
 
+from langchain.agents import create_agent
+from langchain.tools import tool
+
 from .models import coach_model
+
+WELLNESS_SEARCH_TOOL_NAME = "search_wellness_knowledge"
 
 SYSTEM_PROMPT = """You are the Pocket Wellness Coach.
 
@@ -49,4 +54,24 @@ def build_coach(retriever, model=None):
         system_prompt=SYSTEM_PROMPT)``. This is the Session 4/7 coach shape, with
         your retriever behind the one tool.
     """
-    raise NotImplementedError("agent.py: implement build_coach (Sessions 4/7)")
+    @tool(WELLNESS_SEARCH_TOOL_NAME)
+    def search_wellness(query: str) -> str:
+        """Search the Wellness knowledge base for relevant documents matching the query.
+        Use this tool whenever you need factual information to answer the user's question accurately.
+        Only answer from the knowledge base. 
+        
+        Args:
+            query: A specific search phrase or set of keywords describing the topic or question.
+
+        Returns:
+            A formatted string containing matching Source Chunk Ids, Relevance scores, and the Content.
+        """
+        docs = retriever(query, k=5)
+        return "\n\n".join(f"[Source {i}]:\n{doc.text}" for i, doc in enumerate(docs, 1)) or "No results."
+
+    return create_agent(
+        model=f"openai:{coach_model().model_name}",
+        tools=[search_wellness],
+        system_prompt=SYSTEM_PROMPT,
+    )
+

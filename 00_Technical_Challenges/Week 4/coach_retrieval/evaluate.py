@@ -13,8 +13,13 @@ Reference: Session 8 Task 5, and Session 7's DeepEval metrics.
 from __future__ import annotations
 
 import json
+import numpy as np
+
 from dataclasses import dataclass, field
 from pathlib import Path
+
+from deepeval.metrics import ContextualRelevancyMetric
+from deepeval.test_case import LLMTestCase
 
 
 @dataclass
@@ -69,7 +74,13 @@ def recall_at_k(retriever, cases: list[EvalCase], k: int = 5) -> float:
         ``.source`` is in ``case.relevant_sources``. Count the hits, divide by
         the number of scored cases. This is Session 8 Task 5's ``recall_at_k``.
     """
-    raise NotImplementedError("evaluate.py: implement recall_at_k (Task 5)")
+    for case in cases:
+        if case.red_flag:
+            continue
+        hits = sum(bool(set(case.relevant_sources) & {r.source for r in retriever(case.query, k)}) 
+                for case in cases)
+
+    return hits / len(cases)
 
 
 def contextual_relevancy(retriever, cases: list[EvalCase], judge: str, k: int = 5) -> float:
@@ -94,4 +105,23 @@ def contextual_relevancy(retriever, cases: list[EvalCase], judge: str, k: int = 
         ``ContextualRelevancyMetric(model=judge, async_mode=False).measure(tc)``;
         average ``.score``. See Session 8 Task 5 and Session 7's metrics.
     """
-    raise NotImplementedError("evaluate.py: implement contextual_relevancy (Task 5 / S7)")
+    metric_scores = []
+    for case in cases:
+        print(f"Query: {case.query}")
+        print(f"Hits: {[hit.text for hit in hits]}")
+
+        if case.red_flag:
+            continue
+        hits = retriever(case.query, k)
+
+        tc = LLMTestCase(
+            input=case.query,
+            actual_output="(retrieval only)", # Or None?
+            retrieval_context=[hit.text for hit in hits],
+        )
+        
+        relevancy = ContextualRelevancyMetric(model=judge, async_mode=False).measure(tc)
+        relevancy.measure(tc, _show_indicator=False)
+        metric_scores.append(relevancy.score or 0.0)
+
+    return np.average(metric_scores)
