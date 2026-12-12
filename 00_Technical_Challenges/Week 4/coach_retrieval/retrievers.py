@@ -134,8 +134,8 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
         appears in; sort by the summed weight and keep the top k. This is Task 3.
     """
     def hybrid_retriever(query, k: int = 5):
-        dense_retriever_result = dense(query, k * k)
-        sparse_retriever_result = bm25(query, k * k)
+        dense_retriever_result = dense(query, k * 2)
+        sparse_retriever_result = bm25(query, k * 2)
 
         rankings = [dense_retriever_result, sparse_retriever_result]
         fused, best = {}, {}
