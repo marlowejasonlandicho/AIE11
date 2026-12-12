@@ -99,19 +99,18 @@ def build_bm25_retriever(corpus: list[Document]) -> Retriever:
     _tok = re.compile(r"[a-z0-9]+")
     def tokenize(text):
         return _tok.findall(text.lower())
-        # return text.lower()
     
-    _bm25 = BM25Okapi([tokenize(d.text) for d in corpus])
-    def bm25_retriever(query, k: int=5):
-        scores = _bm25.get_scores(tokenize(query))
+    bm25 = BM25Okapi([tokenize(d.text) for d in corpus])
+    
+    def bm25_retriever(query, k: int = 5):
+        scores = bm25.get_scores(tokenize(query))
         order = sorted(range(len(corpus)), key=lambda i: scores[i], reverse=True)[:k]
         return [
             RetrievedDocument(corpus[i].id, corpus[i].text, float(scores[i]), corpus[i].source)
-            for i in order
+                for i in order
         ]
     
     return bm25_retriever
-
 
 def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -> Retriever:
     """Fuse the dense and BM25 rankings with Reciprocal Rank Fusion.  Task 3.
@@ -134,9 +133,9 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
         add ``1 / (rrf_k + rank)`` (rank starting at 1) across the lists it
         appears in; sort by the summed weight and keep the top k. This is Task 3.
     """
-    def hybrid_retriever(query, k: int, candidate_k: int = 10):
-        dense_retriever_result = dense(query, candidate_k)
-        sparse_retriever_result = bm25(query, candidate_k)
+    def hybrid_retriever(query, k: int = 5):
+        dense_retriever_result = dense(query, k * k)
+        sparse_retriever_result = bm25(query, k * k)
 
         rankings = [dense_retriever_result, sparse_retriever_result]
         fused, best = {}, {}
@@ -146,7 +145,11 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
                 fused[doc.id] = fused.get(doc.id, 0.0) + 1.0 / (rrf_k + rank)
                 best.setdefault(doc.id, doc)
         order = sorted(fused, key=lambda i: fused[i], reverse=True)
-        return [RetrievedDocument(best[i].id, best[i].text, fused[i], best[i].source) for i in order]
+        
+        return [
+            RetrievedDocument(best[i].id, best[i].text, fused[i], best[i].source) 
+                for i in order
+        ][:k]
 
     return hybrid_retriever
 
@@ -173,11 +176,14 @@ def build_rerank_retriever(base: Retriever, reranker, candidate_k: int = 20) -> 
         per candidate; ``numpy.argsort(-scores)[:k]`` gives the winners. The
         reranker is stage two - never run it over the whole corpus. This is Task 4.
     """
-    def rerank_retriever(query, k:int=5, candidate_k:int = candidate_k):
-        candidates = base(query, k, candidate_k)
+    def rerank_retriever(query, k: int = 5):        
+        candidates = base(query, candidate_k)
         scores = reranker.predict([[query, c.text] for c in candidates])
         top_indices = np.argsort(-np.asarray(scores))[:k]
-        return [RetrievedDocument(candidates[i].id, candidates[i].text, float(scores[i]),
-                                candidates[i].source) for i in top_indices]
+        
+        return [
+            RetrievedDocument(candidates[i].id, candidates[i].text, float(scores[i]), candidates[i].source) 
+                for i in top_indices
+        ]
     
     return rerank_retriever

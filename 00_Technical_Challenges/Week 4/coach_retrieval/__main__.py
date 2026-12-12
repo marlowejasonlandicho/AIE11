@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import uuid
 
 from dotenv import load_dotenv
 
@@ -33,6 +34,9 @@ from .retrievers import (
     build_rerank_retriever,
     load_reranker,
 )
+
+from langgraph.types import Command, interrupt
+import uuid
 
 RETRIEVER_NAMES = ["dense", "bm25", "hybrid", "rerank"]
 
@@ -57,9 +61,30 @@ def cmd_ask(args) -> None:
 
     retriever = _build_retrievers([args.retriever])[args.retriever]
     coach = build_coach(retriever)
-    result = coach.invoke({"messages": [{"role": "user", "content": args.message}]})
-    print(result["messages"][-1].content)
+    config = {"configurable": {"thread_id": f'CASE-{uuid.uuid4()}'}}
 
+    result = coach.invoke({"messages": [{"role": "user", "content": args.message}]},
+                          config)
+
+    if "__interrupt__" in result:
+        review = result["__interrupt__"][0].value
+        print("TO USER:", review["holding_message"])
+        print("FLAGGED:", review["categories"])
+        print("REPLY:", review["draft_reply"])
+
+        choice = input("accept / edit / ignore: ").strip().lower()
+        decision = {"type": choice}
+
+        if choice == "edit":
+            decision["message"] = input("Replacement reply: ")
+            result = coach.invoke(Command(resume=decision), config)
+        elif choice == "accept":
+            decision["message"] = review["draft_reply"]
+            result = coach.invoke(Command(resume=decision), config)
+        else:
+            result = coach.invoke(Command(resume={"type": "ignore"}), config)
+
+    print(result["messages"][-1].content)
 
 def cmd_eval(args) -> None:
     from .evaluate import contextual_relevancy, load_eval_cases, recall_at_k

@@ -74,13 +74,16 @@ def recall_at_k(retriever, cases: list[EvalCase], k: int = 5) -> float:
         ``.source`` is in ``case.relevant_sources``. Count the hits, divide by
         the number of scored cases. This is Session 8 Task 5's ``recall_at_k``.
     """
-    for case in cases:
-        if case.red_flag:
-            continue
-        hits = sum(bool(set(case.relevant_sources) & {r.source for r in retriever(case.query, k)}) 
-                for case in cases)
+    scored_cases = [case for case in cases if not case.red_flag]
+    if not scored_cases:
+        return 0.0
 
-    return hits / len(cases)
+    hits = sum(
+        bool(set(case.relevant_sources) & {r.source for r in retriever(case.query, k)})
+            for case in scored_cases
+    )
+
+    return hits / len(scored_cases)
 
 
 def contextual_relevancy(retriever, cases: list[EvalCase], judge: str, k: int = 5) -> float:
@@ -105,23 +108,29 @@ def contextual_relevancy(retriever, cases: list[EvalCase], judge: str, k: int = 
         ``ContextualRelevancyMetric(model=judge, async_mode=False).measure(tc)``;
         average ``.score``. See Session 8 Task 5 and Session 7's metrics.
     """
+    metric = ContextualRelevancyMetric(
+        model=judge,
+        include_reason=False,
+        async_mode=False,
+    )
+
     metric_scores = []
     for case in cases:
-        print(f"Query: {case.query}")
-        print(f"Hits: {[hit.text for hit in hits]}")
-
         if case.red_flag:
             continue
+
         hits = retriever(case.query, k)
+        if not hits:
+            metric_scores.append(0.0)
+            continue
 
         tc = LLMTestCase(
             input=case.query,
-            actual_output="(retrieval only)", # Or None?
+            actual_output="(retrieval only)",
             retrieval_context=[hit.text for hit in hits],
         )
-        
-        relevancy = ContextualRelevancyMetric(model=judge, async_mode=False).measure(tc)
-        relevancy.measure(tc, _show_indicator=False)
-        metric_scores.append(relevancy.score or 0.0)
 
-    return np.average(metric_scores)
+        metric.measure(tc)
+        metric_scores.append(metric.score if metric.score is not None else 0.0)
+
+    return float(np.mean(metric_scores)) if metric_scores else 0.0
