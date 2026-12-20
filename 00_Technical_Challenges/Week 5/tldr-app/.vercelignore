@@ -1,0 +1,7 @@
+# Offline tools: never deployed
+app/evals/
+app/scripts/
+# Local-only
+**/.venv/
+**/.env
+**/node_modules/

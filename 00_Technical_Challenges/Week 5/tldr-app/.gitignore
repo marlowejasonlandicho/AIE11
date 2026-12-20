@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+__pycache__
+.venv
+.deepeval/
+data/rag_eval_results.json
