@@ -1,24 +1,28 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
+    "backend": {
+      "root": ".",
+      "framework": "fastapi",
+      "entrypoint": "app.main:app"
+    },
     "frontend": {
       "root": "frontend/",
       "framework": "vite"
-    },
-    "backend": {
-      "root": "./",
-      "framework": "fastapi",
-      "entrypoint": "app.main:app",
-      "functions": {
-        "app/**/*.py": {
-          "maxDuration": 300,
-          "excludeFiles": "{frontend/**,app/evals/**,app/scripts/**}"
-        }
-      }
     }
   },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": { "service": "backend" } },
-    { "source": "/(.*)", "destination": { "service": "frontend" } }
+    {
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "backend"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "frontend"
+      }
+    }
   ]
 }

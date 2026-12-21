@@ -1,6 +1,7 @@
 """FastAPI entrypoint: auth routes, PDF ingest, and chat. Vercel serves `app` from this file."""
 import hashlib
 import json
+import logging
 import os
 import queue
 import re
@@ -14,6 +15,7 @@ from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from fastapi.responses import Response
+from langchain_core.callbacks import UsageMetadataCallbackHandler, get_usage_metadata_callback
 
 from langchain_core.documents import Document
 from pydantic import BaseModel
@@ -23,6 +25,9 @@ from app import auth
 from app.agent import GRAPH, answer_question
 from app.auth import current_user
 from app.clients import COLLECTION, library, qdrant, qdrant_vector_store, tavily
+from app.telemetry import RequestUsage, estimate_openai_cost_usd, request_usage_context
+
+logger = logging.getLogger(__name__)
 
 # Vercel kills the function at maxDuration (300s in vercel.json, the Hobby maximum). Each /api/chat request
 # gets this many seconds: research stops early to keep time for the answer, and optional steps (revise,
@@ -201,7 +206,8 @@ def chat(body: ChatBody, user: str = Depends(current_user)):
         {
             "role": message.role, 
             "content": re.sub(r"\s*\[\d+\]", "", message.content)[:4000]
-        }   for message in body.messages[-10:] if message.role in ("user", "assistant")
+        }   
+            for message in body.messages[-1:] if message.role in ("user", "assistant")
     ]
 
     if not history or history[-1]["role"] != "user" or not history[-1]["content"].strip():
@@ -209,22 +215,63 @@ def chat(body: ChatBody, user: str = Depends(current_user)):
 
     events: queue.Queue = queue.Queue()
     deadline = time.monotonic() + TIME_BUDGET
+    request_id = uuid.uuid4().hex
+    started_at = time.perf_counter()
 
     def work():
+        request_usage = RequestUsage()
+        usage_callback: UsageMetadataCallbackHandler | None = None
+        outcome = "error"
+        error_type: str | None = None
         try:
-            out = answer_question(
-                history,
-                user,
-                deadline=deadline,
-                on_step=lambda t: events.put({"type": "step", "text": t}),
-            )
+            with request_usage_context(request_usage):
+                with get_usage_metadata_callback() as usage_callback:
+                    out = answer_question(
+                        history,
+                        user,
+                        deadline=deadline,
+                        on_step=lambda t: events.put({"type": "step", "text": t}),
+                    )
             out.pop("contexts")
             events.put({"type": "result", "data": out})
+            outcome = "success"
         except (openai.APITimeoutError, httpx.TimeoutException):
+            outcome = "timeout"
             events.put({"type": "error", "detail": "That took too long. Try again, or ask a narrower question."})
-        except Exception:
+        except Exception as exc:
+            error_type = type(exc).__name__
             events.put({"type": "error", "detail": "Something went wrong while answering. Please try again."})
         finally:
+            llm_usage = usage_callback.usage_metadata if usage_callback is not None else {}
+            estimated_cost = estimate_openai_cost_usd(llm_usage, request_usage)
+            metrics = {
+                "event": "chat_request_metrics",
+                "request_id": request_id,
+                "duration_ms": round((time.perf_counter() - started_at) * 1000, 2),
+                "outcome": outcome,
+                "error_type": error_type,
+                "llm_usage": llm_usage,
+                "embedding_usage": {
+                    model: {
+                        "tokens": request_usage.embedding_tokens.get(model, 0),
+                        "operations": request_usage.embedding_operations.get(model, 0),
+                    }
+                    for model in request_usage.embedding_tokens.keys()
+                    | request_usage.embedding_operations.keys()
+                },
+                "tavily_requests": request_usage.tavily_requests,
+                "estimated_openai_cost_usd": (
+                    round(estimated_cost, 10) if estimated_cost is not None else None
+                ),
+                "cost_estimate_status": (
+                    "estimated"
+                    if estimated_cost is not None
+                    else "unknown_model_rate"
+                    if llm_usage or request_usage.embedding_tokens
+                    else "usage_unavailable"
+                ),
+            }
+            logger.info("chat_request_metrics %s", json.dumps(metrics, separators=(",", ":"), sort_keys=True))
             events.put(None)
 
     threading.Thread(target=work, daemon=True).start()
@@ -241,7 +288,11 @@ def chat(body: ChatBody, user: str = Depends(current_user)):
             yield json.dumps(event) + "\n"
 
     return StreamingResponse(stream(), media_type="application/x-ndjson",
-                             headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+                             headers={
+                                 "Cache-Control": "no-cache",
+                                 "X-Accel-Buffering": "no",
+                                 "X-Request-ID": request_id,
+                             })
 
 @app.get("/graph/image")
 async def get_graph_image():

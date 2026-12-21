@@ -6,3 +6,6 @@ __pycache__
 .venv
 .deepeval/
 data/rag_eval_results.json
+.vscode
+.vercel
+.env*

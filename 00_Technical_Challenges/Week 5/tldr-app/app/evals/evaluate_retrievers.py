@@ -1,14 +1,14 @@
 """Three commands to run from the repository root:
 
     # score one retriever on the reviewed eval set
-    uv run python -m app.scripts.evaluate_retrievers eval --retriever hybrid --k 5
+    uv run python -m app.evals.evaluate_retrievers eval --retriever hybrid --k 5
 
     # recall@k for all four retrievers, side by side
-    uv run python -m app.scripts.evaluate_retrievers compare --k 5
+    uv run python -m app.evals.evaluate_retrievers compare --k 5
 
 Run from the repository root.
 
-    uv run python -m app.scripts.evaluate_retrievers
+    uv run python -m app.evals.evaluate_retrievers
 """
 
 from __future__ import annotations
@@ -32,7 +32,6 @@ from ..retrievers import (
     build_dense_retriever,
     build_bm25_retriever,
     build_hybrid_retriever,
-    build_rerank_retriever,
 )
 from app.utility import  load_documents
 
@@ -40,7 +39,8 @@ ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
 GOLDEN_SET_PATH = ROOT / "data" / "rag_golden_set.json"
 
-RETRIEVER_NAMES = ["dense", "bm25", "hybrid", "rerank"]
+# RETRIEVER_NAMES = ["dense", "bm25", "hybrid", "rerank"]
+RETRIEVER_NAMES = ["dense", "bm25", "hybrid"]
 JUDGE_MODEL = "gpt-5.4-mini"
 
 _cases = None
@@ -56,8 +56,8 @@ def _build_retrievers(names: list[str], documents: list[Document]) -> dict:
         built["bm25"] = bm25
     if {"hybrid", "rerank"} & set(names):
         built["hybrid"] = build_hybrid_retriever(dense, built["bm25"])
-    if "rerank" in names:
-        built["rerank"] = build_rerank_retriever(built["hybrid"])
+    # if "rerank" in names:
+    #     built["rerank"] = build_rerank_retriever(built["hybrid"])
 
     return built
 
@@ -76,7 +76,7 @@ def cmd_eval(args) -> None:
     metric_scores = []
 
     for case in scored_cases:
-        documents = load_documents(case.query, args.k, "you@example.com", "AmericanCollegeHealthSciences-Wellnessguide.pdf")
+        documents = load_documents(case.query, args.k, "you@example.com", "Marcus-Aurelius-Meditations.pdf")
         scores = [score for _, score in documents]
         corpus = [doc for doc, _, in documents] 
 
@@ -111,7 +111,7 @@ def cmd_compare(args) -> None:
     print(f"recall@{args.k} on {len(scored_cases)} reviewed cases:\n")
 
     for case in scored_cases:
-        documents = load_documents(case.query, args.k, "you@example.com", "AmericanCollegeHealthSciences-Wellnessguide.pdf")
+        documents = load_documents(case.query, args.k, "you@example.com", "Marcus-Aurelius-Meditations.pdf")
         scores = [score for _, score in documents]
         corpus = [doc for doc, _, in documents] 
 
@@ -172,13 +172,17 @@ def load_eval_cases(path: str | Path = "data/eval_cases.jsonl") -> list[EvalCase
         )
     return cases
 
-# def recall_at_k(retriever, cases: list[EvalCase], k: int = 5) -> float:
 def recall_at_k(retriever, case: EvalCase, k: int = 5) -> float:
     """Fraction of cases whose relevant source appeared in the top k."""
 
-    return 1.0 if bool(set(case.page) & {r.page for r in retriever(case.query, k)}) else 0.0
+    contains_word = any(
+        target in r.text 
+        for r in retriever(case.query, k) 
+        for target in case.relevant
+    )
 
-# def contextual_relevancy(retriever, cases: list[EvalCase], judge: str, k: int = 5) -> float:
+    return 1.0 if contains_word else 0.0
+
 def contextual_relevancy(retriever, case: EvalCase, judge: str, k: int = 5) -> float:
     """Average DeepEval contextual-relevancy over the cases."""
 

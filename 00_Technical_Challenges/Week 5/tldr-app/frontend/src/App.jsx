@@ -660,24 +660,27 @@ function Library({ onLogout }) {
     e.preventDefault();
     const text = input.trim();
     if (!text) return;
-    const next = [...turns, { role: "user", content: text }];
-    setTurns(next);
+    const userMessage = { role: "user", content: text };
+    setTurns((current) => [...current, userMessage]);
     setInput("");
     setNotice("");
-    await runChat(next);
+    await runChat(userMessage);
   }
 
-  async function runChat(messages) {
+  async function runChat(userMessage) {
     setBusy(true);
     setError("");
     setLive([]);
     try {
       const data = await postStream(
         "/api/chat",
-        { messages: messages.map(({ role, content }) => ({ role, content })) },
+        { messages: [{ role: userMessage.role, content: userMessage.content }] },
         (ev) => ev.type === "step" && setLive((steps) => [...steps, ev.text]),
       );
-      setTurns([...messages, { role: "assistant", content: data.text, data }]);
+      setTurns((current) => [
+        ...current,
+        { role: "assistant", content: data.text, data },
+      ]);
     } catch (err) {
       setError(err.message);
     }
@@ -725,7 +728,7 @@ function Library({ onLogout }) {
       current.filter((_, index) => index !== assistantIndex),
     );
     setNotice(
-      "Marked incorrect. This answer was removed from future LLM context; the original question remains.",
+      "Marked incorrect. This answer was removed from the conversation.",
     );
   }
 
@@ -760,7 +763,9 @@ function Library({ onLogout }) {
           <header className="top">
             <h1>TL;DR Bookshelf Search</h1>
             <p className="sub">
-              Ask about any topic across the books you have uploaded.
+              Ask about any topic across the books you have uploaded. Each
+              question is answered independently; earlier turns aren’t sent as
+              context.
             </p>
           </header>
 
@@ -772,7 +777,7 @@ function Library({ onLogout }) {
                 onChange={(e) => setInput(e.target.value)}
                 placeholder={
                   turns.length
-                    ? "Reply or ask a follow-up"
+                    ? "Ask another question"
                     : "e.g. how do B-tree indexes work?"
                 }
                 aria-label="Message"

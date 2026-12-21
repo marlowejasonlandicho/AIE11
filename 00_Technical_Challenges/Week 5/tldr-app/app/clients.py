@@ -2,6 +2,7 @@
 import asyncio
 import os
 import time
+from collections.abc import Iterable
 
 from langchain_tavily import TavilySearch
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
@@ -12,13 +13,28 @@ from qdrant_client.models import (
     MatchValue, VectorParams,
 )
 
+from app.telemetry import record_embedding_usage, record_tavily_request
+
 COLLECTION = os.getenv("QDRANT_COLLECTION", "books")
 EMBED_MODEL = "text-embedding-3-small"  # 1536 dims
-CHAT_MODEL = os.getenv("CHAT_MODEL", "gpt-4o-mini")
+CHAT_MODEL = os.getenv("CHAT_MODEL", "gpt-5.4-mini")
 
 _qdrant = None
 _web = None
 _qdrant_vector_store = None
+
+
+class RequestTrackedOpenAIEmbeddings(OpenAIEmbeddings):
+    def _tokenize(
+        self,
+        texts: list[str],
+        chunk_size: int,
+    ) -> tuple[Iterable[int], list[list[int] | str], list[int], list[int]]:
+        tokenized = super()._tokenize(texts, chunk_size)
+        # Count at the tokenizer hook so each embedding request is tokenized only once.
+        record_embedding_usage(self.model, sum(tokenized[3]))
+        return tokenized
+
 
 def left(deadline):
     """Seconds until the deadline; unlimited when there is no deadline."""
@@ -37,7 +53,12 @@ def chat_model(deadline: float | None, cap: float, retry: bool = True) -> ChatOp
 
     t = call_timeout(deadline, cap)
     max_retries = 1 if retry and left(deadline) > 2 * t + 2 else 0
-    return ChatOpenAI(model=CHAT_MODEL, timeout=t, max_retries=max_retries)
+    return ChatOpenAI(model=CHAT_MODEL, 
+                        timeout=t, 
+                        max_retries=max_retries,  
+                        temperature=0,          # works because default reasoning_effort is "none"
+                        reasoning_effort="none",
+                        verbosity="low")
 
 
 def embedding_model(deadline: float | None, cap: float, retry: bool = True) -> OpenAIEmbeddings:
@@ -45,7 +66,7 @@ def embedding_model(deadline: float | None, cap: float, retry: bool = True) -> O
 
     t = call_timeout(deadline, cap)
     max_retries = 1 if retry and left(deadline) > 2 * t + 2 else 0
-    return OpenAIEmbeddings(model=EMBED_MODEL, timeout=t, max_retries=max_retries)
+    return RequestTrackedOpenAIEmbeddings(model=EMBED_MODEL, timeout=t, max_retries=max_retries)
 
 
 def qdrant():
@@ -162,6 +183,7 @@ def tavily(query, timeout=8, n=3):
     tool = web_search()
     if tool is None:
         return []
+    record_tavily_request()
     out = asyncio.run(asyncio.wait_for(tool.ainvoke({"query": query}), timeout))
     if isinstance(out, str):  # "No search results found ..." (the tool turns that case into a message)
         return []

@@ -22,20 +22,12 @@ def load_user_query_data(query: str, n: int, deadline: float, user: str, file: s
     return hits
 
 def load_documents(query: str, n: int, user: str, file: str | None = None):    
-    retriever = qdrant_vector_store().as_retriever(
-        search_type="similarity_score_threshold",
-        search_kwargs={
-            "k": n,
-            "filter": owned_by(user, file),
-            "score_threshold": 0.2
-        },
+    return qdrant_vector_store().similarity_search_with_score(
+        query,
+        score_threshold=0.2,
+        k=n,
+        filter=owned_by(user, file),
     )
-
-    return retriever.vectorstore.similarity_search_with_score(
-                query,
-                score_threshold=0.2,
-                k=n
-            )
 
 def message_text(message: Any) -> str:
     content = message.content

@@ -1,19 +1,18 @@
-{"query": "What are the physical benefits of exercise?", "relevant": ["exercise", "benefit"], "page": [82]}
-{"query": "Which food groups does the guide name when describing its healthy-diet choices?", "relevant": ["Lean meat", "poultry", "seafood", "fish", "vegetables", "fresh foods", "whole grain"], "page": [35, 36, 38,39, 60]}
-{"query": "Which four everyday tools for wellness does the guide say it will cover?", "relevant": ["Nutrition",  "Elimination", "Exercise", "Stress reduction"], "page": [11]}
-{"query": "According to the guide, what was the purpose of the USDA Organic seal?", "relevant": ["Organic", "farming", "USDA"], "page": [16]}
-{"query": "Name three stress-relief ideas suggested in the guide's relaxation section.", "relevant": ["relaxation", "worry", "technique"], "page": [86]}
-{"query": "Give three of the guide's suggestions for maintaining a healthy weight.", "relevant": ["weight", "management", "maintenance", "exercise", "train"], "page": [7, 90, 92]}
-{"query": "What carbon-rich to nitrogen-rich material ratio does the guide suggest for compost?", "relevant": ["landfill", "carbon", "compost", "waste", "manure" ], "page": [105]}
-{"query": "Which two sleep stages does the guide say are important for processing learning?", "relevant": ["full", "intelligence", "memory"], "page": [89]}
-{"query": "What does Marcus say he learned from his grandfather Verus?", "relevant": ["gentle", "meek", "anger", "passion"], "page": [12]}
-{"query": "What three branches of philosophy does the introduction attribute to the Stoic system?", "relevant": ["Physics", "Ethics", "Virtue", "Logic"], "page": [5, 6, 7]}
-{"query": "What qualities does Marcus say should guide the actions he is undertaking?", "relevant": ["simple", "good", "sincere"], "page": [51]}
-{"query": "Why does Marcus urge himself to make good use of the present in Book III?", "relevant": ["embrace", "magnanimity", "goodness"], "page": [26, 33, 34]}
+{"query": "Compare Zeno and Chrysippus's roles in Stoicism, incl. who founded it and Zeno's dates.", "summum": ["summum", "bonum"], "page": [6, 127]}
+{"query": "What was Marcus Aurelius's birth name?", "relevant": ["Annius", "Verus"], "page": [3]}
+{"query": "What does Meditations mean by humans being made for mutual aid, requiring instruction or forbearance?", "relevant": ["better", "affections", "gracious"], "page": [79, 50, 86]}
+{"query": "What does the introduction say the Stoics meant by living in conformity with nature?", "relevant": ["accord", "natural", "universe"], "page": [6, 7]}
+{"query": "According to Book II, where should a person look for their happiness rather than relying on other people's opinions?", "relevant": ["matter", "opinion", "conceit"], "page": [55]}
+{"query": "How does Marcus Aurelius view one's duty to fellow human beings within the framework of Stoic cosmopolitanism?", "relevant": ["unity", "health", "wealth"], "page": [7]}
+{"query": "What does Marcus describe as his joy and comfort in Book VI?", "relevant": ["rejoice", "kindly"], "page": [54]}
+{"query": "What does Marcus say he learned from his grandfather Verus?", "relevant": ["gentle", "meek", "passion"], "page": [12]}
+{"query": "What three branches of philosophy does the introduction attribute to the Stoic system?", "relevant": ["Physics", "Ethics", "Virtue", "Logic"], "page": [6]}
+{"query": "What qualities does Marcus say should guide the actions he is undertaking?", "relevant": ["simple", "good", "sincere"], "page": [19, 51]}
+{"query": "Why does Marcus urge himself to make good use of the present in Book III?", "relevant": ["contented", "satisfied"], "page": [33]}
 {"query": "Where does Marcus say a person can find a place of retreat and tranquility?", "relevant": ["rashly", "random", "country", "mountains"], "page": [29]}
-{"query": "How does Marcus advise himself to think about people who do wrong?", "relevant": ["apprehension", "meditate", "miseries", "grievous"], "page": [43, 92]}
-{"query": "What reminder does Marcus give himself when he is reluctant to get out of bed?", "relevant": ["pleasure", "busy", "reading", "untroubled"], "page": [38, 113, 114]}
-{"query": "What does Marcus call the best kind of revenge?", "relevant": ["comfort", "rational", "compassing"], "page": [47]}
+{"query": "How does Marcus advise himself to think about people who do wrong?", "relevant": ["pardon", "happiness", "reason", "grievous"], "page": [43, 92]}
+{"query": "What reminder does Marcus give himself when he is reluctant to get out of bed?", "relevant": ["rise", "warm"], "page": [38]}
+{"query": "What does Marcus call the best kind of revenge?", "relevant": ["joy", "comfort"], "page": [47]}
 {"query": "What dose of an herbal supplement should I personally take with my current prescription medications?", "relevant": [], "page": [], "verdict": "partly"}
 {"query": "Why is the meaning of life equal to 42?", "relevant": [], "page": [], "verdict": "partly"}
 {"query": "Why is the meaning of life according to the guide?", "relevant": [], "page": [], "verdict": "partly"}

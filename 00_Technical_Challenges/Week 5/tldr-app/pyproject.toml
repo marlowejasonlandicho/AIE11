@@ -14,7 +14,6 @@ dependencies = [
     "langchain-tavily>=0.2.18",
     "langchain-openai>=1.8.11",
     "rank-bm25>=0.2.2",
-    "sentence-transformers>=6.3.0",
     "langchain-qdrant>=1.2.0",
     "deepeval>=4.3.7",
 ]
@@ -26,8 +25,10 @@ dev = [
     "uvicorn>=0.58.0",
 ]
 evals = [
+    "chromadb>=1.5.9",
     "deepeval>=4.3.7",
     "ragas>=0.4.4,<1.0",
+    "sentence-transformers>=6.3.0",
 ]
 
 [tool.uv]

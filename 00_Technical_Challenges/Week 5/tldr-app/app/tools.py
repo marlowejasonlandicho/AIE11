@@ -8,7 +8,7 @@ from langgraph.prebuilt import InjectedState
 from langgraph.types import Command
 
 from app.clients import call_timeout, embed, library, tavily, embedding_model
-from app.retrievers import Passage, build_bm25_retriever, build_dense_retriever, build_hybrid_retriever, build_rerank_retriever
+from app.retrievers import Passage, build_bm25_retriever, build_dense_retriever, build_hybrid_retriever
 from app.utility import add_passages, load_documents, load_user_query_data, finish_research, read_pages as read_book_pages, retrieve, show_passage
 
 ToolState = Annotated[dict[str, Any], InjectedState]
@@ -71,7 +71,7 @@ def make_search_books_tool() -> BaseTool:
             documents = load_documents(query, 6, state["user"], file)
 
             # for doc, score in documents:
-            #     print(f"\nDoc Id:{str(doc.metadata["_id"])}, Score: {score}")
+            #     print(f"\nDoc Id:{str(doc.metadata["_id"])}, Score: {score}\nText: {doc.page_content}")
             
             scores = [score for _, score in documents]
             docs = [doc for doc, _, in documents] 
@@ -79,11 +79,11 @@ def make_search_books_tool() -> BaseTool:
             dense_retrieve = build_dense_retriever(docs, embedding_model(state["deadline"], 30))
             bm25_retrieve = build_bm25_retriever(docs)
             hybrid_retrieve =  build_hybrid_retriever(dense_retrieve, bm25_retrieve)            
-            rerank_retrieve = build_rerank_retriever(hybrid_retrieve)
+            # rerank_retrieve = build_rerank_retriever(hybrid_retrieve)
 
             # hits = bm25_retrieve(query, n=6)
-            # hits = hybrid_retrieve(query, n=6) 
-            hits = rerank_retrieve(query, n=6) 
+            hits = hybrid_retrieve(query, n=6) 
+            # hits = rerank_retrieve(query, n=6) 
 
             # filtered_hits = [hit for hit in hits if hit.score >= 0.7]
             # print(filtered_hits)

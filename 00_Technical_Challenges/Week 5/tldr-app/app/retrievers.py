@@ -30,15 +30,15 @@ class Passage:
     score: float
     url: str = ""
 
-def load_reranker(model_name: str = "BAAI/bge-reranker-v2-m3"):
-    """Load the local cross-encoder used by ``build_rerank_retriever``. 
-    Downloads once, then runs on the box - no extra API key. Returns a
-    ``sentence_transformers.CrossEncoder`` whose ``.predict([[query, doc], ...])``
-    gives a relevance score per pair.
-    """
-    from sentence_transformers import CrossEncoder
+# def load_reranker(model_name: str = "BAAI/bge-reranker-v2-m3"):
+#     """Load the local cross-encoder used by ``build_rerank_retriever``. 
+#     Downloads once, then runs on the box - no extra API key. Returns a
+#     ``sentence_transformers.CrossEncoder`` whose ``.predict([[query, doc], ...])``
+#     gives a relevance score per pair.
+#     """
+#     from sentence_transformers import CrossEncoder
 
-    return CrossEncoder(model_name)
+#     return CrossEncoder(model_name)
 
 def build_dense_retriever(documents: list[Document], embedder) -> Retriever:
     """Embed every chunk once; retrieve by cosine similarity."""
@@ -148,7 +148,7 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
             order = sorted(fused, key=lambda i: fused[i], reverse=True)
 
             # for i in order:
-            #     print(f"\n\nHybrid Text:{best[i].text}, Hybrid Score: {round(fused[i], 3)}")
+            #     print(f"\n\nHybrid Id:{best[i].id}, Hybrid Text:{best[i].text}, Hybrid Score: {round(fused[i], 3)}")
 
             return [
                 Passage(
@@ -172,35 +172,35 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
 
     return hybrid_retriever
 
-def build_rerank_retriever(base: Retriever, candidate_k: int = 20) -> Retriever:
-    """Retrieve a wide pool, then re-score it with a cross-encoder."""
+# def build_rerank_retriever(base: Retriever, candidate_k: int = 20) -> Retriever:
+#     """Retrieve a wide pool, then re-score it with a cross-encoder."""
 
-    reranker = load_reranker()
+#     reranker = load_reranker()
 
-    def rerank_retriever(query, n: int = 6):      
-        try:
-            candidates = base(query, candidate_k)
-            scores = reranker.predict([[query, c.text] for c in candidates])
-            top_indices = np.argsort(-np.asarray(scores))[:n]
+#     def rerank_retriever(query, n: int = 6):      
+#         try:
+#             candidates = base(query, candidate_k)
+#             scores = reranker.predict([[query, c.text] for c in candidates])
+#             top_indices = np.argsort(-np.asarray(scores))[:n]
         
-            return [
-                Passage(
-                    id=candidates[i].id,
-                    kind=candidates[i].kind,
-                    file=candidates[i].file,
-                    page=candidates[i].page,
-                    label=candidates[i].label,
-                    chapter=candidates[i].chapter,
-                    text=candidates[i].text,
-                    score=float(scores[i]),
-                )
-                for i in top_indices
-            ]
-        except Exception as e:
-            error_message = str(e)
-            print(f"Error type: {type(e).__name__} in rerank_retriever")
-            print(f"Message: {error_message}")
+#             return [
+#                 Passage(
+#                     id=candidates[i].id,
+#                     kind=candidates[i].kind,
+#                     file=candidates[i].file,
+#                     page=candidates[i].page,
+#                     label=candidates[i].label,
+#                     chapter=candidates[i].chapter,
+#                     text=candidates[i].text,
+#                     score=float(scores[i]),
+#                 )
+#                 for i in top_indices
+#             ]
+#         except Exception as e:
+#             error_message = str(e)
+#             print(f"Error type: {type(e).__name__} in rerank_retriever")
+#             print(f"Message: {error_message}")
         
-        return []
+#         return []
     
-    return rerank_retriever
+#     return rerank_retriever
