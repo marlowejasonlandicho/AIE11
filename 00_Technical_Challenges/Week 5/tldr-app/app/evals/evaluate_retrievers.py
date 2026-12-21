@@ -76,7 +76,7 @@ def cmd_eval(args) -> None:
     metric_scores = []
 
     for case in scored_cases:
-        documents = load_documents(case.query, args.k, "you@example.com", "Marcus-Aurelius-Meditations.pdf")
+        documents = load_documents(case.query, args.k, args.email, "Marcus-Aurelius-Meditations.pdf")
         scores = [score for _, score in documents]
         corpus = [doc for doc, _, in documents] 
 
@@ -111,7 +111,7 @@ def cmd_compare(args) -> None:
     print(f"recall@{args.k} on {len(scored_cases)} reviewed cases:\n")
 
     for case in scored_cases:
-        documents = load_documents(case.query, args.k, "you@example.com", "Marcus-Aurelius-Meditations.pdf")
+        documents = load_documents(case.query, args.k, args.email, "Marcus-Aurelius-Meditations.pdf")
         scores = [score for _, score in documents]
         corpus = [doc for doc, _, in documents] 
 
@@ -136,11 +136,14 @@ def main() -> None:
     p_eval.add_argument("--retriever", choices=RETRIEVER_NAMES, default="hybrid")
     p_eval.add_argument("--k", type=int, default=5)
     p_eval.add_argument("--no-judge", action="store_true", help="recall only, skip the judge calls")
+    p_eval.add_argument("--email", type=str, default="you@example.com")
+
     p_eval.set_defaults(func=cmd_eval)
 
     p_cmp = sub.add_parser("compare", help="recall@k for all four retrievers")
     p_cmp.add_argument("--k", type=int, default=5)
     p_cmp.set_defaults(func=cmd_compare)
+    p_cmp.add_argument("--email", type=str, default="you@example.com")
 
     args = parser.parse_args()
     args.func(args)

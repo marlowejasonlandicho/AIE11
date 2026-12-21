@@ -24,7 +24,7 @@ def load_user_query_data(query: str, n: int, deadline: float, user: str, file: s
 def load_documents(query: str, n: int, user: str, file: str | None = None):    
     return qdrant_vector_store().similarity_search_with_score(
         query,
-        score_threshold=0.2,
+        score_threshold=0.3,
         k=n,
         filter=owned_by(user, file),
     )

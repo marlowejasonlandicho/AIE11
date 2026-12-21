@@ -1,5 +1,5 @@
-"""The four retrievers.
-
+"""
+The four retrievers.
     dense_retriever     - Using Vector Store
     bm25_retriever      - exact-token lexical search
     hybrid_retriever    - dense + BM25 via RRF
@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from typing import Callable
 from langchain_core.documents import Document
 from rank_bm25 import BM25Okapi
+# from fastembed.rerank.cross_encoder import TextCrossEncoder
 
 import numpy as np
 import re
@@ -171,6 +172,30 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
         return []
 
     return hybrid_retriever
+
+# def build_rerank_retriever(base: Retriever, candidate_k: int = 20) -> Retriever:
+#     """Retrieve a wide pool, then re-score it with a cross-encoder."""
+
+#     reranker = TextCrossEncoder(model_name="Xenova/ms-marco-MiniLM-L-6-v2") 
+
+#     def rerank_retriever(query, n: int = 6):
+        
+#         try:          
+#             candidates = base(query, candidate_k)
+
+#             # Cross-encoder rerank
+#             rerank_scores = list(reranker.rerank(query, candidates))
+#             ranked = sorted(zip(candidates, rerank_scores), key=lambda x: x[1], reverse=True)[:n]
+#             return ranked
+        
+#         except Exception as e:
+#             error_message = str(e)
+#             print(f"Error type: {type(e).__name__} in rerank_retriever")
+#             print(f"Message: {error_message}")
+        
+#         return []
+    
+#     return rerank_retriever
 
 # def build_rerank_retriever(base: Retriever, candidate_k: int = 20) -> Retriever:
 #     """Retrieve a wide pool, then re-score it with a cross-encoder."""

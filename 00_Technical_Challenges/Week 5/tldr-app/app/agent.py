@@ -53,7 +53,6 @@ AGENT_PROMPT = """You research questions for a user using their library of books
     Be efficient: call done as soon as the evidence is good enough."""
 
 DRAFT_PROMPT = """You are a research assistant for a user. 
-    Answer the question concisely using only the numbered passages from their books. 
     Cite inline as [n] using the numbers shown.
     If it involves a sample code, try to show one. 
     If the passages do not fully cover the question, say so plainly. 
@@ -201,13 +200,14 @@ def fact_check_node(state: AnswerState):
     llm_context = "\n\n".join(f"[{i + 1}] {source.text}" for i, source in enumerate(state["sources"]))
 
     try:
-        judge_llm_response = chat_model(state["deadline"], 15, retry=False).bind(
+        fact_check_llm_response = chat_model(state["deadline"], 15, retry=False).bind(
             response_format={"type": "json_object"}
         ).invoke([
                 {
                     "role": "system",
                     "content": (
                         "You fact-check an answer against source passages. "
+                        "Answer only from the passages provided and do not assume relevance. "
                         'Reply with JSON only: {"verdict": "supported" | "partly" | "unsupported", '
                         '"unsupported_claims": ["<claim that no passage backs up>", ...]}. '
                         "Ignore citation formatting, and ignore statements that say the sources do not cover something."
@@ -218,7 +218,7 @@ def fact_check_node(state: AnswerState):
                     "content": f"Passages:\n{llm_context}\n\nAnswer:\n{state["answer"]}",
                 },
             ])
-        message_content = json.loads(message_text(judge_llm_response))
+        message_content = json.loads(message_text(fact_check_llm_response))
         
         verdict = (
             message_content.get("verdict")
@@ -237,14 +237,6 @@ def fact_check_node(state: AnswerState):
     
     except Exception:
         return {"checked_now": False}
-
-    # if judge_llm_response is None:
-    #     return {"checked_now": False}
-    
-    # return {
-    #     "verdict": judge_llm_response, 
-    #     "checked_now": True
-    # }
 
     
 def revise_node(state: AnswerState):
